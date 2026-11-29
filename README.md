@@ -10,6 +10,11 @@
   <img src="https://thehamzaarshad.github.io/assets/typing-light.svg" alt="Assalam-o-Alaikum!" />
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/avatar-dark.svg?v=827e2ff1" />
+  <img src="https://thehamzaarshad.github.io/assets/avatar-light.svg?v=827e2ff1" alt="Hamza Arshad" width="112" height="112" />
+</picture>
+
 <a href="https://github.com/thehamzaarshad?tab=repositories"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-stars-dark.svg?v=1a4ea803" />
   <img src="https://thehamzaarshad.github.io/assets/stat-stars-light.svg?v=38391070" alt="GitHub stars" />
@@ -165,8 +170,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=2280b203" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=6a1c5aa2" alt="GitHub contribution streak" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=39395b10" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=ffc9108a" alt="GitHub contribution streak" width="420" />
 </picture></a>
 <br/>
 <a href="https://github.com/thehamzaarshad"><picture>
@@ -191,8 +196,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=e6913d80" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=f428da2f" alt="GitHub contributions, last 31 days" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=9a3a1037" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=39436b33" alt="GitHub contributions, last 31 days" width="420" />
 </picture></a>
 
 </div>
