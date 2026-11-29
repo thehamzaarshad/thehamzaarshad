@@ -1,3 +1,4 @@
+<!-- ===================== HEADER ===================== -->
 <div align="center">
 
 <picture>
@@ -31,6 +32,7 @@
   <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
 </picture>
 
+<!-- ===================== ABOUT ===================== -->
 <div align="center">
 
 <h3 align="center">
@@ -42,14 +44,10 @@
 
 </div>
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/about-dark.svg?v=e83c62ff" />
-  <img src="https://thehamzaarshad.github.io/assets/about-light.svg?v=e83c62ff" alt="About Me" width="400" />
-</picture>
-
-</div>
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/icon-work-dark.svg" /><img src="https://thehamzaarshad.github.io/assets/icon-work-light.svg" alt="" height="18" align="absmiddle" /></picture> I work as **Student** & **Self Taught Developer**
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/icon-target-dark.svg" /><img src="https://thehamzaarshad.github.io/assets/icon-target-light.svg" alt="" height="18" align="absmiddle" /></picture> Currently working on **Open Source Projects**
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/icon-learn-dark.svg" /><img src="https://thehamzaarshad.github.io/assets/icon-learn-light.svg" alt="" height="18" align="absmiddle" /></picture> Currently learning **TypeScript, Next.js & Svelte**
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/icon-location-dark.svg" /><img src="https://thehamzaarshad.github.io/assets/icon-location-light.svg" alt="" height="18" align="absmiddle" /></picture> Based in **Kharian, Gujrat, Pakistan**
 
 <div align="center">
 
@@ -65,6 +63,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/skill-git-dark.svg" />
   <img src="https://thehamzaarshad.github.io/assets/skill-git-light.svg" alt="Git" />
 </picture>
+<!-- TODO: add after creating the SVGs in /assets (skill-typescript, skill-nextjs, skill-svelte), same pattern as above -->
 
 <br/>
 
@@ -125,6 +124,7 @@
   <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
 </picture>
 
+<!-- ===================== CONTRIBUTION PULSE ===================== -->
 <div align="center">
 
 <h3 align="center">
@@ -139,27 +139,36 @@
   <img src="https://thehamzaarshad.github.io/assets/ecg-light.svg" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/pulse-note-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/pulse-note-light.svg" alt="Pulse note" width="400" />
-</picture>
+<sub>An ICU bedside monitor driven by my real GitHub activity. It behaves like a real heart: it rests while I'm idle, speeds up while I work, and recovers afterwards. Updates every ~5 minutes via GitHub Actions.</sub>
 
 </div>
 
-<div align="center">
+<details>
+<summary><b><picture><source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/icon-vitals-dark.svg" /><img src="https://thehamzaarshad.github.io/assets/icon-vitals-light.svg" alt="" height="18" align="absmiddle" /></picture> How to read my vitals</b></summary>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/vitals-guide-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/vitals-guide-light.svg" alt="How to read my vitals" width="380" />
-</picture>
+<br/>
 
-</div>
+| Vital | What it means | How it is computed |
+| ----- | ------------- | ------------------ |
+| **HR** (BPM) | Live effort | Rests at ~70. Every recent event (push, PR, review, issue) ramps HR up toward ~130 within minutes, and it recovers over ~35 minutes after I stop |
+| **SpO2** (%) | Oxygen saturation | Healthy 97-99%, dips about 1% at full effort. Consistency (active days) nudges it slightly |
+| **NIBP** (mmHg) | Blood pressure | ~118/76 at rest. Systolic rises up to ~148 while working, diastolic barely moves |
+| **RESP** (rpm) | Breathing | 14 at rest, up to 24 while working. The breathing sway on the ECG follows it |
+| **HRV** (RMSSD ms) | Variability | 35-60 ms at rest depending on consistency, drops while working |
+| **NEWS2** | Overall early-warning score | The NHS NEWS2 banding applied to HR, SpO2, systolic BP and RR |
+
+**Rhythms:** normal sinus rhythm at rest, tachycardia while working hard, then back to normal. After 2+ days of no activity: bradycardia → irregular rhythm (PVCs) → **asystole** after 7 days with no activity.
+
+**Alarms:** NEWS2 5-6 = *urgent review*, NEWS2 7+ = *escalate*. The bottom strip shows my last 30 days of contributions.
+
+</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-dark.svg" />
   <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
 </picture>
 
+<!-- ===================== GITHUB ENGINEERING STATS ===================== -->
 <div align="center">
 
 <h3 align="center">
@@ -170,8 +179,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=d165bdf7" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=38b32f35" alt="GitHub contribution streak" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=8a7aebfc" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=e62586ab" alt="GitHub contribution streak" width="420" />
 </picture></a>
 <br/>
 <a href="https://github.com/thehamzaarshad"><picture>
@@ -186,6 +195,7 @@
   <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
 </picture>
 
+<!-- ===================== CONTRIBUTION ANALYTICS ===================== -->
 <div align="center">
 
 <h3 align="center">
@@ -196,8 +206,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=20b6a44b" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=bb4a8e26" alt="GitHub contributions, last 31 days" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=24ad125c" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=9161b3ac" alt="GitHub contributions, last 31 days" width="420" />
 </picture></a>
 
 </div>
@@ -207,6 +217,7 @@
   <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
 </picture>
 
+<!-- ===================== CONTRIBUTION ACTIVITY ===================== -->
 <div align="center">
 
 <h3 align="center">
