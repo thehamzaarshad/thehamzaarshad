@@ -51,7 +51,7 @@ jobs:
           git add -A static scripts/og.stamp.json
           git diff --cached --quiet && exit 0
           git commit -q -m "share images (auto)"
-          git pull --rebase -q && git push -q
+          git pull --rebase --autostash -q && git push -q
 
       - uses: actions/setup-node@v4
         with:
