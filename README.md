@@ -1,8 +1,14 @@
 <div align="center">
 
-<h1 align="center">Hamza Arshad</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/banner-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/banner-light.svg" alt="Hamza Arshad" width="100%" />
+</picture>
 
-<h3 align="center">Assalam-o-Alaikum!</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/typing-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/typing-light.svg" alt="Assalam-o-Alaikum!" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/avatar-dark.svg?v=827e2ff1" />
@@ -20,82 +26,152 @@
 
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
 <div align="center">
 
-<h3 align="center">About Me</h3>
+<h3 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-about-me-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/heading-about-me-light.svg" alt="About Me" height="48" />
+</picture>
+</h3>
 
 </div>
 
-- I work as **Student** & **Self Taught Developer**
-- Currently working on **Open Source Projects**
-- Currently learning **TypeScript, Next.js & Svelte**
-- Based in **Kharian, Gujrat, Pakistan**
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/about-dark.svg?v=e83c62ff" />
+  <img src="https://thehamzaarshad.github.io/assets/about-light.svg?v=e83c62ff" alt="About Me" width="400" />
+</picture>
+
+</div>
 
 <div align="center">
 
-<p align="center"><code>Python</code> <code>JavaScript</code> <code>Git</code></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/skill-python-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/skill-python-light.svg" alt="Python" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/skill-javascript-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/skill-javascript-light.svg" alt="JavaScript" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/skill-git-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/skill-git-light.svg" alt="Git" />
+</picture>
 
 <br/>
 
-<a href="https://github.com/thehamzaarshad">Github</a> · <a href="https://wa.me/923400129843">Whatsapp</a> · <a href="https://thehamzaarshad.github.io">Website</a>
+<a href="https://github.com/thehamzaarshad"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/social-github-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/social-github-light.svg" alt="Github" />
+</picture></a>
+<a href="https://wa.me/923400129843"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/social-whatsapp-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/social-whatsapp-light.svg" alt="Whatsapp" />
+</picture></a>
+<a href="https://thehamzaarshad.github.io"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/social-website-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/social-website-light.svg" alt="Website" />
+</picture></a>
 
 </div>
 
----
-
-<h3 align="center">Projects</h3>
-
-- [**Contribution Pulse**](https://github.com/thehamzaarshad/thehamzaarshad) — ICU-style bedside monitor driven by my real GitHub activity, updated every ~5 minutes via GitHub Actions
-- [**Muslim Pro AI**](https://github.com/thehamzaarshad/muslim-pro-ai) — An open-source Muslim chatbot trained on the Quran
-- [**VolBlock**](https://github.com/thehamzaarshad/volblock) — Android Accessibility Service that blocks the volume keys
-- [**Al-Quran Majeed WebView**](https://github.com/thehamzaarshad/al-quran-majeed-webview) — Simple Android WebView app to read Al-Quran Majeed
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
 <div align="center">
 
-<h3 align="center">Contribution Pulse</h3>
+<h3 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-sec-projects-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/heading-sec-projects-light.svg" alt="Projects" height="48" />
+</picture>
+</h3>
+
+</div>
+
+<div align="center">
+
+<a href="https://github.com/thehamzaarshad/thehamzaarshad"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/card-projects-0-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/card-projects-0-light.svg" alt="Contribution Pulse" width="380" />
+</picture></a>
+<a href="https://github.com/thehamzaarshad/muslim-pro-ai"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/card-projects-1-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/card-projects-1-light.svg" alt="Muslim Pro AI" width="380" />
+</picture></a>
+<a href="https://github.com/thehamzaarshad/volblock"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/card-projects-2-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/card-projects-2-light.svg" alt="VolBlock" width="380" />
+</picture></a>
+<a href="https://github.com/thehamzaarshad/al-quran-majeed-webview"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/card-projects-3-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/card-projects-3-light.svg" alt="Al-Quran Majeed WebView" width="380" />
+</picture></a>
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
+</picture>
+
+<div align="center">
+
+<h3 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-contribution-pulse-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/heading-contribution-pulse-light.svg" alt="Contribution Pulse" height="48" />
+</picture>
+</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/ecg-dark.svg" />
   <img src="https://thehamzaarshad.github.io/assets/ecg-light.svg" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
 </picture>
 
-<sub>An ICU bedside monitor driven by my real GitHub activity. It behaves like a real heart: it rests while I'm idle, speeds up while I work, and recovers afterwards. Updates every ~5 minutes via GitHub Actions.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/pulse-note-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/pulse-note-light.svg" alt="Pulse note" width="400" />
+</picture>
 
 </div>
 
-<details>
-<summary><b>How to read my vitals</b></summary>
+<div align="center">
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/vitals-guide-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/vitals-guide-light.svg" alt="How to read my vitals" width="380" />
+</picture>
 
-| Vital | What it means | How it is computed |
-| ----- | ------------- | ------------------ |
-| **HR** (BPM) | Live effort | Rests at ~70. Every recent event (push, PR, review, issue) ramps HR up toward ~130 within minutes, and it recovers over ~45 minutes after I stop |
-| **SpO2** (%) | Oxygen saturation | Healthy 97-99%, dips about 1% at full effort. Consistency (active days) nudges it slightly |
-| **NIBP** (mmHg) | Blood pressure | ~118/76 at rest. Systolic rises up to ~148 while working, diastolic barely moves |
-| **RESP** (rpm) | Breathing | 14 at rest, up to 24 while working. The breathing sway on the ECG follows it |
-| **HRV** (RMSSD ms) | Variability | 35-60 ms at rest depending on consistency, drops while working |
-| **NEWS2** | Overall early-warning score | The NHS NEWS2 banding applied to HR, SpO2, systolic BP and RR |
+</div>
 
-**Rhythms:** normal sinus rhythm at rest, tachycardia while working hard, then back to normal. After 2+ days of no activity: bradycardia → irregular rhythm (PVCs) → **asystole** after 7 days with no activity.
-
-**Alarms:** NEWS2 5-6 = *urgent review*, NEWS2 7+ = *escalate*. The bottom strip shows my last 30 days of contributions.
-
-</details>
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
 <div align="center">
 
-<h3 align="center">GitHub Engineering Stats</h3>
+<h3 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-github-engineering-stats-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/heading-github-engineering-stats-light.svg" alt="GitHub Engineering Stats" height="48" />
+</picture>
+</h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=c5b1ba3a" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=177237d9" alt="GitHub contribution streak" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=75a63f4c" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=87608b45" alt="GitHub contribution streak" width="420" />
 </picture></a>
 <br/>
 <a href="https://github.com/thehamzaarshad"><picture>
@@ -105,29 +181,50 @@
 
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
 <div align="center">
 
-<h3 align="center">Contribution Analytics</h3>
+<h3 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-contribution-analytics-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/heading-contribution-analytics-light.svg" alt="Contribution Analytics" height="48" />
+</picture>
+</h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=da6a366f" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=70628866" alt="GitHub contributions, last 31 days" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=9519c713" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=9d6a3632" alt="GitHub contributions, last 31 days" width="420" />
 </picture></a>
 
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
 <div align="center">
 
-<h3 align="center">Contribution Activity</h3>
+<h3 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-contribution-activity-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/heading-contribution-activity-light.svg" alt="Contribution Activity" height="48" />
+</picture>
+</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://thehamzaarshad.github.io/assets/snake-light.svg">
   <img alt="Animated snake eating my GitHub contribution grid" src="https://thehamzaarshad.github.io/assets/snake-light.svg" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/footer-dark.svg" />
+  <img src="https://thehamzaarshad.github.io/assets/footer-light.svg" alt="" width="100%" />
 </picture>
 
 </div>
