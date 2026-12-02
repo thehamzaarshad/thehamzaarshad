@@ -6,10 +6,10 @@
 <clipPath id="lb"><rect x="22" y="56" width="376" height="14" rx="7"/></clipPath>
 <rect x="22" y="56" width="376" height="14" rx="7" fill="#E8DFC0"/>
 <g clip-path="url(#lb)">
-<rect x="22.0" y="56" width="234.3" height="14" fill="#B1901F" fill-opacity="1.0"/>
-<rect x="257.8" y="56" width="54.3" height="14" fill="#B1901F" fill-opacity="0.8"/>
-<rect x="313.6" y="56" width="51.8" height="14" fill="#B1901F" fill-opacity="0.64"/>
-<rect x="366.9" y="56" width="10.5" height="14" fill="#B1901F" fill-opacity="0.5"/>
+<rect x="22.0" y="56" width="234.2" height="14" fill="#B1901F" fill-opacity="1.0"/>
+<rect x="257.7" y="56" width="54.3" height="14" fill="#B1901F" fill-opacity="0.8"/>
+<rect x="313.5" y="56" width="51.8" height="14" fill="#B1901F" fill-opacity="0.64"/>
+<rect x="366.8" y="56" width="10.5" height="14" fill="#B1901F" fill-opacity="0.5"/>
 <rect x="378.9" y="56" width="8.4" height="14" fill="#B1901F" fill-opacity="0.38"/>
 <rect x="388.8" y="56" width="3.8" height="14" fill="#B1901F" fill-opacity="0.28"/>
 <rect x="394.1" y="56" width="2.4" height="14" fill="#B1901F" fill-opacity="0.2"/>
