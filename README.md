@@ -17,11 +17,11 @@
 
 <a href="https://github.com/thehamzaarshad?tab=repositories"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-stars-dark.svg?v=1a4ea803" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-stars-light.svg?v=24c6cf4c" alt="GitHub stars" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-stars-light.svg?v=38391070" alt="GitHub stars" />
 </picture></a>
 <a href="https://github.com/thehamzaarshad?tab=followers"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-followers-dark.svg?v=5dd0808c" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-followers-light.svg?v=2edce0be" alt="GitHub followers" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-followers-light.svg?v=337d7f30" alt="GitHub followers" />
 </picture></a>
 
 </div>
@@ -162,8 +162,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=c1787cf4" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=219a8c19" alt="GitHub contribution streak" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=fd590fc3" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=f964a130" alt="GitHub contribution streak" width="420" />
 </picture></a>
 <br/>
 <a href="https://github.com/thehamzaarshad"><picture>
@@ -188,8 +188,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=f639096f" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=d9bcdec3" alt="GitHub contributions, last 31 days" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=88edfcf5" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=bb59b8ad" alt="GitHub contributions, last 31 days" width="420" />
 </picture></a>
 
 </div>
