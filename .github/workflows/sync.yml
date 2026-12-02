@@ -1,5 +1,5 @@
 name: Sync
-# Har 5 min: ECG + saare SVG + README + website. Code private repo "Site" mein hai.
+# Every 5 min: ECG + all SVGs + README + website. The code lives in the private repo "hamza-site".
 on:
   schedule:
     - cron: "*/5 * * * *"
@@ -73,7 +73,7 @@ jobs:
         run: |
           host=$(grep -m1 '^site_url:' profile.txt | sed -E 's|^site_url:[[:space:]]*https?://||; s|/.*||; s|[[:space:]]*$||')
           case "$host" in
-            ""|*.github.io) echo "CNAME: github.io, koi custom domain nahi" ;;
+            ""|*.github.io) echo "CNAME: github.io, no custom domain" ;;
             *) echo "$host" > build/CNAME; echo "CNAME: $host" ;;
           esac
 
