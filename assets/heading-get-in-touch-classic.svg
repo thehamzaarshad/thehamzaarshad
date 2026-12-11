@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 48" width="256" height="48" role="img" aria-label="Get in touch">
+<rect x="1" y="1" width="254" height="46" rx="23" fill="#EEEEEE" stroke="#DEDEDE" stroke-width="2"/>
+<rect x="22.5" y="20.5" width="7.0" height="7.0" fill="#000000" transform="rotate(45 26 24)"></rect><rect x="226.5" y="20.5" width="7.0" height="7.0" fill="#000000" transform="rotate(45 230 24)"></rect>
+<text x="128.0" y="31" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="22" fill="#000000">Get in touch</text>
+</svg>

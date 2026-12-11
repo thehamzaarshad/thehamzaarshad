@@ -1,0 +1,28 @@
+name: Uptime
+# Moved from the private hamza-site repo (public repo Actions are free).
+on:
+  schedule:
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: thehamzaarshad/hamza-site
+          token: ${{ secrets.DEPLOY_TOKEN }}
+          path: site
+      - name: Check site and workers
+        run: |
+          SITE=$(grep -m1 '^site_url:' site/profile.txt | awk '{print $2}' | sed 's#/*$##')
+          echo "site: $SITE"
+          curl -fsS -o /dev/null --max-time 20 "$SITE/"
+          curl -fsS -o /dev/null --max-time 20 "$SITE/cv"
+          for u in https://contact.hamzaofficial4726.workers.dev https://admin-api.hamzaofficial4726.workers.dev; do
+            c=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$u")
+            echo "$u -> $c"
+            if [ "$c" = "000" ] || [ "$c" -ge 500 ]; then exit 1; fi
+          done

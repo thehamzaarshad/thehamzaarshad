@@ -1,0 +1,155 @@
+name: Sync
+# Every 5 min: ECG + all SVGs + README + website. The code lives in the private repo "hamza-site".
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/sync.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: pub-assets
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: pub
+      - uses: actions/checkout@v4
+        with:
+          repository: thehamzaarshad/hamza-site
+          token: ${{ secrets.DEPLOY_TOKEN }}
+          path: site
+
+      - name: ECG
+        continue-on-error: true
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 site/scripts/ecg.py --out pub/assets/ecg.svg
+
+      - name: Pillow (share images)
+        continue-on-error: true
+        run: pip install --quiet --break-system-packages pillow
+
+      - name: SVGs + README
+        run: python3 site/scripts/gen_assets.py --site site --out pub/assets --readme pub/README.md --json site/src/lib/generated.json
+
+      - name: Share images commit
+        continue-on-error: true
+        working-directory: site
+        run: |
+          git config user.name "sync-bot"
+          git config user.email "sync-bot@users.noreply.github.com"
+          git add -A static scripts/og.stamp.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "share images (auto)"
+          git pull --rebase --autostash -q && git push -q
+
+      - name: Decide (skip if nothing changed)
+        id: decide
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          # ecg*.svg time ke saath badalta hai, is liye key mein nahi; uski jagah har ghante ek rebuild
+          assets=$(find pub/assets -type f ! -name 'ecg*' | sort | xargs sha256sum | sha256sum | cut -c1-16)
+          key="$(git -C site rev-parse HEAD)-$assets-$(date -u +%Y%m%d%H)"
+          prev=$(cat pub/.build-key 2>/dev/null || true)
+          echo "key=$key" >> "$GITHUB_OUTPUT"
+          if [ "$key" = "$prev" ] && [ "$EVENT" = "schedule" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Kuch nahi badla, build + deploy skip"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.decide.outputs.skip != 'true'
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Install
+        if: steps.decide.outputs.skip != 'true'
+        working-directory: site
+        run: npm ci --silent
+
+      - name: Lint + test (deploy nahi rokta)
+        if: steps.decide.outputs.skip != 'true'
+        continue-on-error: true
+        working-directory: site
+        run: |
+          npm run lint
+          npm test
+
+      - name: Build website
+        if: steps.decide.outputs.skip != 'true'
+        working-directory: site
+        run: |
+          mkdir -p static/assets
+          cp ../pub/assets/*.svg static/assets/
+          cp ../pub/assets/*.json static/assets/ 2>/dev/null || true
+          npm run build --silent
+
+      - name: CNAME
+        if: steps.decide.outputs.skip != 'true'
+        working-directory: site
+        env:
+          TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+        run: |
+          host=$(grep -m1 '^site_url:' profile.txt | sed -E 's|^site_url:[[:space:]]*https?://||; s|/.*||; s|[[:space:]]*$||')
+          case "$host" in
+            ""|*.github.io)
+              # The dashboard's "Add domain" step sets the domain on GitHub before site_url changes.
+              # force_orphan would wipe it, so keep whatever CNAME the website repo has right now.
+              api=https://api.github.com/repos/thehamzaarshad/thehamzaarshad.github.io
+              keep=""
+              if curl -sS -f -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" "$api/pages" -o /tmp/pages.json 2>/dev/null; then
+                keep=$(python3 -c "import json;print(json.load(open('/tmp/pages.json')).get('cname') or '')" | tr -d '[:space:]')
+              else
+                keep=$(curl -sS -f -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github.raw" "$api/contents/CNAME" 2>/dev/null | head -n1 | tr -d '[:space:]' || true)
+              fi
+              if [ -n "$keep" ]; then echo "$keep" > build/CNAME; echo "CNAME: keeping $keep (added in the dashboard, not switched yet)"
+              else echo "CNAME: github.io, no custom domain"; fi ;;
+            *) echo "$host" > build/CNAME; echo "CNAME: $host" ;;
+          esac
+
+      - uses: peaceiris/actions-gh-pages@v4
+        if: steps.decide.outputs.skip != 'true'
+        with:
+          personal_token: ${{ secrets.DEPLOY_TOKEN }}
+          external_repository: thehamzaarshad/thehamzaarshad.github.io
+          publish_branch: main
+          publish_dir: ./site/build
+          force_orphan: true
+          commit_message: "deploy"
+
+      - name: Remember build key
+        if: steps.decide.outputs.skip != 'true'
+        env:
+          KEY: ${{ steps.decide.outputs.key }}
+        run: echo "$KEY" > pub/.build-key
+
+      - name: Commit README + assets
+        if: always()
+        working-directory: pub
+        run: |
+          git config user.name "sync-bot"
+          git config user.email "sync-bot@users.noreply.github.com"
+          git add -A README.md assets
+          [ -f .build-key ] && git add .build-key
+          git diff --cached --quiet && exit 0
+          git commit -q -m "sync: assets + README"
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs -q && git push -q; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          [ "$ok" = 1 ]
