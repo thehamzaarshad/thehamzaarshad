@@ -6,8 +6,8 @@
 <clipPath id="lb"><rect x="22" y="56" width="376" height="14" rx="7"/></clipPath>
 <rect x="22" y="56" width="376" height="14" rx="7" fill="#BCBCBC"/>
 <g clip-path="url(#lb)">
-<rect x="22.0" y="56" width="248.3" height="14" fill="#000000" fill-opacity="1.0"/>
-<rect x="271.8" y="56" width="49.1" height="14" fill="#000000" fill-opacity="0.8"/>
+<rect x="22.0" y="56" width="248.4" height="14" fill="#000000" fill-opacity="1.0"/>
+<rect x="271.9" y="56" width="49.1" height="14" fill="#000000" fill-opacity="0.8"/>
 <rect x="322.5" y="56" width="45.3" height="14" fill="#000000" fill-opacity="0.64"/>
 <rect x="369.3" y="56" width="10.0" height="14" fill="#000000" fill-opacity="0.5"/>
 <rect x="380.8" y="56" width="7.5" height="14" fill="#000000" fill-opacity="0.38"/>
