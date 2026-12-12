@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 165 48" width="165" height="48" role="img" aria-label="Rólam">
+<rect x="1" y="1" width="163" height="46" rx="23" fill="#EEEEEE" stroke="#DEDEDE" stroke-width="2"/>
+<rect x="22.5" y="20.5" width="7.0" height="7.0" fill="#000000" transform="rotate(45 26 24)"></rect><rect x="135.5" y="20.5" width="7.0" height="7.0" fill="#000000" transform="rotate(45 139 24)"></rect>
+<text x="82.5" y="31" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="22" fill="#000000">Rólam</text>
+</svg>

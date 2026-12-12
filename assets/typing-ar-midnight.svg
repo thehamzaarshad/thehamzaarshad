@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 377 40" width="377" height="40" role="img" aria-label="السلام عليكم!">
+<defs><clipPath id="c"><rect x="264.5" y="0" height="40" width="0"><animate attributeName="x" values="264.5;112.5;112.5;264.5" keyTimes="0;.4;.9;1" dur="6s" repeatCount="indefinite"/><animate attributeName="width" values="0;152;152;0" keyTimes="0;.4;.9;1" dur="6s" repeatCount="indefinite"/></rect></clipPath></defs>
+<text x="112.5" y="27" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="20" direction="rtl" text-anchor="end" fill="#C2C2C2" textLength="152" lengthAdjust="spacingAndGlyphs" clip-path="url(#c)">السلام عليكم!</text>
+<rect y="7" width="2" height="26" fill="#C2C2C2"><animate attributeName="x" values="264.5;112.5;112.5;264.5" keyTimes="0;.4;.9;1" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect>
+</svg>
