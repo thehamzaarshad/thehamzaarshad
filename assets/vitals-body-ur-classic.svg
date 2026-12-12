@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 820" width="380" height="820" role="img" aria-label="How to read my vitals">
 <rect x="1" y="1" width="378" height="818" rx="18" fill="#F8F8F8" stroke="#000000" stroke-opacity="0.4" stroke-width="2"/>
-<text direction="rtl" x="358" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#111111" fill-opacity="0.78">براہِ راست ریڈنگ، اپ ڈیٹ 13 Dec, 00:54 PKT</text>
+<text direction="rtl" x="358" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#111111" fill-opacity="0.78">براہِ راست ریڈنگ، اپ ڈیٹ 13 Dec, 00:58 PKT</text>
 <rect x="14" y="44" width="352" height="102" rx="12" fill="none" stroke="#000000" stroke-opacity="0.2" stroke-width="1.5"/>
 <text direction="rtl" x="352" y="72" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#111111">HR (BPM)</text>
-<text x="28" y="74" text-anchor="start" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#000000">76</text>
+<text x="28" y="74" text-anchor="start" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#000000">78</text>
 <text direction="rtl" x="352" y="96" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#111111">براہِ راست سرگرمی. آرام میں تقریباً 70</tspan></text>
 <text direction="rtl" x="352" y="115" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#111111">رہتا ہے، حالیہ GitHub سرگرمی پر بڑھتا ہے</tspan></text>
 <text direction="rtl" x="352" y="134" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#111111">اور کام رکنے کے بعد بحال ہوتا ہے۔</tspan></text>
@@ -14,17 +14,17 @@
 <text direction="rtl" x="352" y="227" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#111111">سرگرمی میں معمولی کمی ہوسکتی ہے۔</tspan></text>
 <rect x="14" y="249" width="352" height="83" rx="12" fill="none" stroke="#000000" stroke-opacity="0.2" stroke-width="1.5"/>
 <text direction="rtl" x="352" y="277" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#111111">NIBP (mmHg)</text>
-<text x="28" y="279" text-anchor="start" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#000000">126/79</text>
+<text x="28" y="279" text-anchor="start" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#000000">123/80</text>
 <text direction="rtl" x="352" y="301" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#111111">بلڈ پریشر. آرام میں تقریباً 118/76؛ کام کے</tspan></text>
 <text direction="rtl" x="352" y="320" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#111111">دوران اوپری دباؤ بڑھتا ہے۔</tspan></text>
 <rect x="14" y="342" width="352" height="83" rx="12" fill="none" stroke="#000000" stroke-opacity="0.2" stroke-width="1.5"/>
 <text direction="rtl" x="352" y="370" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#111111">RESP (rpm)</text>
-<text x="28" y="372" text-anchor="start" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#000000">15</text>
+<text x="28" y="372" text-anchor="start" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#000000">17</text>
 <text direction="rtl" x="352" y="394" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#111111">سانس کی رفتار. آرام میں تقریباً 14 اور کام</tspan></text>
 <text direction="rtl" x="352" y="413" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#111111">کے دوران 24 تک۔</tspan></text>
 <rect x="14" y="435" width="352" height="83" rx="12" fill="none" stroke="#000000" stroke-opacity="0.2" stroke-width="1.5"/>
 <text direction="rtl" x="352" y="463" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#111111">HRV (RMSSD ms)</text>
-<text x="28" y="465" text-anchor="start" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#000000">48</text>
+<text x="28" y="465" text-anchor="start" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#000000">47</text>
 <text direction="rtl" x="352" y="487" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#111111">دل کی دھڑکن میں تغیر. آرام میں عموماً 35</tspan></text>
 <text direction="rtl" x="352" y="506" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#111111">سے 60 ملی سیکنڈ، کام کے دوران کم ہوتا ہے۔</tspan></text>
 <rect x="14" y="528" width="352" height="102" rx="12" fill="none" stroke="#000000" stroke-opacity="0.2" stroke-width="1.5"/>
