@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 955" width="380" height="955" role="img" aria-label="How to read my vitals">
+<rect x="1" y="1" width="378" height="953" rx="18" fill="#0C0C2E" stroke="#C2C2C2" stroke-opacity="0.4" stroke-width="2"/>
+<text x="22" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#E2E2F0" fill-opacity="0.78">Valori live, actualizate 13 Dec, 00:35 PKT</text>
+<rect x="14" y="44" width="352" height="121" rx="12" fill="none" stroke="#C2C2C2" stroke-opacity="0.2" stroke-width="1.5"/>
+<text x="28" y="72" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E2E2F0">HR (BPM)</text>
+<text x="352" y="74" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#C2C2C2">74</text>
+<text x="28" y="96" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">Efort în timp real. Este în jur de 70 în</tspan></text>
+<text x="28" y="115" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">repaus, crește odată cu activitatea</tspan></text>
+<text x="28" y="134" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">recentă de pe GitHub și revine după ce mă</tspan></text>
+<text x="28" y="153" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">opresc.</tspan></text>
+<rect x="14" y="175" width="352" height="102" rx="12" fill="none" stroke="#C2C2C2" stroke-opacity="0.2" stroke-width="1.5"/>
+<text x="28" y="203" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E2E2F0">SpO2 (%)</text>
+<text x="352" y="205" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#C2C2C2">99</text>
+<text x="28" y="227" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">Saturația oxigenului. De obicei 97–99%,</tspan></text>
+<text x="28" y="246" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">poate scădea ușor în timpul efortului</tspan></text>
+<text x="28" y="265" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">intens.</tspan></text>
+<rect x="14" y="287" width="352" height="102" rx="12" fill="none" stroke="#C2C2C2" stroke-opacity="0.2" stroke-width="1.5"/>
+<text x="28" y="315" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E2E2F0">NIBP (mmHg)</text>
+<text x="352" y="317" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#C2C2C2">125/79</text>
+<text x="28" y="339" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">Tensiunea arterială. Aproximativ 118/76 în</tspan></text>
+<text x="28" y="358" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">repaus; valoarea sistolică crește în</tspan></text>
+<text x="28" y="377" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">timpul lucrului.</tspan></text>
+<rect x="14" y="399" width="352" height="83" rx="12" fill="none" stroke="#C2C2C2" stroke-opacity="0.2" stroke-width="1.5"/>
+<text x="28" y="427" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E2E2F0">RESP (rpm)</text>
+<text x="352" y="429" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#C2C2C2">16</text>
+<text x="28" y="451" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">Frecvența respiratorie. Aproximativ 14 în</tspan></text>
+<text x="28" y="470" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">repaus și până la 24 în timpul lucrului.</tspan></text>
+<rect x="14" y="492" width="352" height="102" rx="12" fill="none" stroke="#C2C2C2" stroke-opacity="0.2" stroke-width="1.5"/>
+<text x="28" y="520" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E2E2F0">HRV (RMSSD ms)</text>
+<text x="352" y="522" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#C2C2C2">52</text>
+<text x="28" y="544" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">Variabilitatea ritmului cardiac. De obicei</tspan></text>
+<text x="28" y="563" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">35–60 ms în repaus și scade în timpul</tspan></text>
+<text x="28" y="582" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">activității.</tspan></text>
+<rect x="14" y="604" width="352" height="121" rx="12" fill="none" stroke="#C2C2C2" stroke-opacity="0.2" stroke-width="1.5"/>
+<text x="28" y="632" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E2E2F0">NEWS2</text>
+<text x="352" y="634" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#C2C2C2">0</text>
+<text x="28" y="656" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">Scor general de avertizare timpurie.</tspan></text>
+<text x="28" y="675" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">Scorul NHS NEWS2 ia în calcul pulsul,</tspan></text>
+<text x="28" y="694" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">oxigenul, tensiunea sistolică și</tspan></text>
+<text x="28" y="713" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">respirația.</tspan></text>
+<text x="22" y="755" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="700" font-style="normal" fill="#E2E2F0">Ritmuri:</tspan><tspan font-weight="400" font-style="normal" fill="#E2E2F0"> ritm sinusal normal în repaus,</tspan></text>
+<text x="22" y="775" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">tahicardie în timpul muncii intense,</tspan></text>
+<text x="22" y="795" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">apoi revine. După 2+ zile fără</tspan></text>
+<text x="22" y="815" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">activitate: bradicardie → ritm neregulat</tspan></text>
+<text x="22" y="835" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">→</tspan><tspan font-weight="700" font-style="normal" fill="#E2E2F0"> asistolie</tspan><tspan font-weight="400" font-style="normal" fill="#E2E2F0"> după 7 zile.</tspan></text>
+<text x="22" y="867" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="700" font-style="normal" fill="#E2E2F0">Alarme:</tspan><tspan font-weight="400" font-style="normal" fill="#E2E2F0"> NEWS2 5-6 =</tspan><tspan font-weight="400" font-style="italic" fill="#E2E2F0"> evaluare urgentă</tspan><tspan font-weight="400" font-style="normal" fill="#E2E2F0">, 7+</tspan></text>
+<text x="22" y="887" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">=</tspan><tspan font-weight="400" font-style="italic" fill="#E2E2F0"> escaladare</tspan><tspan font-weight="400" font-style="normal" fill="#E2E2F0">. Banda de jos arată</tspan></text>
+<text x="22" y="907" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">contribuțiile mele din ultimele 30 de</tspan></text>
+<text x="22" y="927" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">zile.</tspan></text>
+</svg>

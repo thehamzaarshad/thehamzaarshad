@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 899" width="380" height="899" role="img" aria-label="How to read my vitals">
+<rect x="1" y="1" width="378" height="897" rx="18" fill="#042526" stroke="#DDDDDD" stroke-opacity="0.4" stroke-width="2"/>
+<text x="22" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#E6F0EE" fill-opacity="0.78">Élő adat, frissítve 13 Dec, 00:35 PKT</text>
+<rect x="14" y="44" width="352" height="102" rx="12" fill="none" stroke="#DDDDDD" stroke-opacity="0.2" stroke-width="1.5"/>
+<text x="28" y="72" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E6F0EE">HR (BPM)</text>
+<text x="352" y="74" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#DDDDDD">74</text>
+<text x="28" y="96" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">Aktuális terhelés. Nyugalomban körülbelül</tspan></text>
+<text x="28" y="115" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">70, a friss GitHub-aktivitással emelkedik,</tspan></text>
+<text x="28" y="134" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">majd a munka befejezése után visszaáll.</tspan></text>
+<rect x="14" y="156" width="352" height="83" rx="12" fill="none" stroke="#DDDDDD" stroke-opacity="0.2" stroke-width="1.5"/>
+<text x="28" y="184" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E6F0EE">SpO2 (%)</text>
+<text x="352" y="186" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#DDDDDD">99</text>
+<text x="28" y="208" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">Véroxigénszint. Általában 97–99%, intenzív</tspan></text>
+<text x="28" y="227" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">terheléskor kissé csökkenhet.</tspan></text>
+<rect x="14" y="249" width="352" height="83" rx="12" fill="none" stroke="#DDDDDD" stroke-opacity="0.2" stroke-width="1.5"/>
+<text x="28" y="277" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E6F0EE">NIBP (mmHg)</text>
+<text x="352" y="279" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#DDDDDD">125/79</text>
+<text x="28" y="301" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">Vérnyomás. Nyugalomban körülbelül 118/76;</tspan></text>
+<text x="28" y="320" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">munka közben a szisztolés érték emelkedik.</tspan></text>
+<rect x="14" y="342" width="352" height="83" rx="12" fill="none" stroke="#DDDDDD" stroke-opacity="0.2" stroke-width="1.5"/>
+<text x="28" y="370" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E6F0EE">RESP (rpm)</text>
+<text x="352" y="372" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#DDDDDD">16</text>
+<text x="28" y="394" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">Légzésszám. Nyugalomban körülbelül 14,</tspan></text>
+<text x="28" y="413" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">munka közben akár 24.</tspan></text>
+<rect x="14" y="435" width="352" height="83" rx="12" fill="none" stroke="#DDDDDD" stroke-opacity="0.2" stroke-width="1.5"/>
+<text x="28" y="463" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E6F0EE">HRV (RMSSD ms)</text>
+<text x="352" y="465" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#DDDDDD">52</text>
+<text x="28" y="487" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">Szívfrekvencia-variabilitás. Nyugalomban</tspan></text>
+<text x="28" y="506" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">általában 35–60 ms, munka közben csökken.</tspan></text>
+<rect x="14" y="528" width="352" height="121" rx="12" fill="none" stroke="#DDDDDD" stroke-opacity="0.2" stroke-width="1.5"/>
+<text x="28" y="556" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E6F0EE">NEWS2</text>
+<text x="352" y="558" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#DDDDDD">0</text>
+<text x="28" y="580" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">Összesített korai figyelmeztető pontszám.</tspan></text>
+<text x="28" y="599" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">Az NHS NEWS2 besorolása a pulzust, az</tspan></text>
+<text x="28" y="618" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">oxigénszintet, a vérnyomást és a légzést</tspan></text>
+<text x="28" y="637" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">veszi figyelembe.</tspan></text>
+<text x="22" y="679" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="700" font-style="normal" fill="#E6F0EE">Ritmusok:</tspan><tspan font-weight="400" font-style="normal" fill="#E6F0EE"> nyugalomban normál</tspan></text>
+<text x="22" y="699" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">szinuszritmus, kemény munka közben</tspan></text>
+<text x="22" y="719" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">tachycardia, majd vissza. 2+ nap</tspan></text>
+<text x="22" y="739" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">aktivitás nélkül: bradycardia →</tspan></text>
+<text x="22" y="759" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">szabálytalan ritmus →</tspan><tspan font-weight="700" font-style="normal" fill="#E6F0EE"> asystolia</tspan><tspan font-weight="400" font-style="normal" fill="#E6F0EE"> 7 nap</tspan></text>
+<text x="22" y="779" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">után.</tspan></text>
+<text x="22" y="811" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="700" font-style="normal" fill="#E6F0EE">Riasztások:</tspan><tspan font-weight="400" font-style="normal" fill="#E6F0EE"> NEWS2 5-6 =</tspan><tspan font-weight="400" font-style="italic" fill="#E6F0EE"> sürgős</tspan></text>
+<text x="22" y="831" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="italic" fill="#E6F0EE">felülvizsgálat</tspan><tspan font-weight="400" font-style="normal" fill="#E6F0EE">, 7+ =</tspan><tspan font-weight="400" font-style="italic" fill="#E6F0EE"> azonnali</tspan></text>
+<text x="22" y="851" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="italic" fill="#E6F0EE">beavatkozás</tspan><tspan font-weight="400" font-style="normal" fill="#E6F0EE">. Az alsó sáv az elmúlt 30</tspan></text>
+<text x="22" y="871" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">nap hozzájárulásait mutatja.</tspan></text>
+</svg>

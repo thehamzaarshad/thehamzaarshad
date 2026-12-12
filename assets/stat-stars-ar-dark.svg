@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 147 34" width="147" height="34" role="img" aria-label="النجوم 10">
+<clipPath id="bc"><rect x="1" y="1" width="145" height="32" rx="10"/></clipPath>
+<g clip-path="url(#bc)"><rect width="147" height="34" fill="#2C1F2B"/><rect x="102" width="45" height="34" fill="#DCA54C"/></g>
+<rect x="1" y="1" width="145" height="32" rx="10" fill="none" stroke="#4F3B3A" stroke-width="2"/>
+<g transform="translate(13 9) scale(.95)" stroke="#DCA54C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M8 1.5l2.1 4.4 4.8.6-3.5 3.3.9 4.8L8 12.3 3.7 14.6l.9-4.8L1.1 6.5l4.8-.6z"/></g>
+<text x="36" y="21.5" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#DCA54C" text-anchor="end" direction="rtl">النجوم</text>
+<text x="124.9" y="22" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1A160C" text-anchor="middle">10</text>
+</svg>
