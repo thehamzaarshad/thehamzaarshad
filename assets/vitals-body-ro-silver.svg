@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 955" width="380" height="955" role="img" aria-label="How to read my vitals">
 <rect x="1" y="1" width="378" height="953" rx="18" fill="#DADADA" stroke="#000000" stroke-opacity="0.4" stroke-width="2"/>
-<text x="22" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#141414" fill-opacity="0.78">Valori live, actualizate 13 Dec, 00:49 PKT</text>
+<text x="22" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#141414" fill-opacity="0.78">Valori live, actualizate 13 Dec, 00:54 PKT</text>
 <rect x="14" y="44" width="352" height="121" rx="12" fill="none" stroke="#000000" stroke-opacity="0.2" stroke-width="1.5"/>
 <text x="28" y="72" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#141414">HR (BPM)</text>
 <text x="352" y="74" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#000000">76</text>
@@ -16,7 +16,7 @@
 <text x="28" y="265" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#141414">intens.</tspan></text>
 <rect x="14" y="287" width="352" height="102" rx="12" fill="none" stroke="#000000" stroke-opacity="0.2" stroke-width="1.5"/>
 <text x="28" y="315" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#141414">NIBP (mmHg)</text>
-<text x="352" y="317" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#000000">125/78</text>
+<text x="352" y="317" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#000000">126/79</text>
 <text x="28" y="339" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#141414">Tensiunea arterială. Aproximativ 118/76 în</tspan></text>
 <text x="28" y="358" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#141414">repaus; valoarea sistolică crește în</tspan></text>
 <text x="28" y="377" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#141414">timpul lucrului.</tspan></text>
@@ -27,7 +27,7 @@
 <text x="28" y="470" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#141414">repaus și până la 24 în timpul lucrului.</tspan></text>
 <rect x="14" y="492" width="352" height="102" rx="12" fill="none" stroke="#000000" stroke-opacity="0.2" stroke-width="1.5"/>
 <text x="28" y="520" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#141414">HRV (RMSSD ms)</text>
-<text x="352" y="522" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#000000">52</text>
+<text x="352" y="522" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#000000">48</text>
 <text x="28" y="544" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#141414">Variabilitatea ritmului cardiac. De obicei</tspan></text>
 <text x="28" y="563" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#141414">35–60 ms în repaus și scade în timpul</tspan></text>
 <text x="28" y="582" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#141414">activității.</tspan></text>
