@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 115" width="380" height="115" role="img" aria-label="نبض المساهمة">
+<rect x="1" y="1" width="378" height="113" rx="18" fill="#F9F6EE" stroke="#E8DFC0" stroke-width="2"/>
+<rect x="18" y="16" width="8" height="8" fill="#816917" transform="rotate(45 22 20)"/>
+<text direction="rtl" x="358" y="36" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#816917">نبض المساهمة</text>
+<text direction="rtl" x="358" y="59" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6E5712">شاشة مراقبة على نمط العناية المركزة تعرض نشاطي</text>
+<text direction="rtl" x="358" y="76" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6E5712">الفعلي على GitHub، وتتحدث كل خمس دقائق</text>
+<text direction="rtl" x="358" y="93" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6E5712">تقريبًا.</text>
+</svg>
