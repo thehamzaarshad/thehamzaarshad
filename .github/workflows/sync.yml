@@ -1,9 +1,18 @@
 name: Sync
 # Every 5 min: ECG + all SVGs + README + website. The code lives in the private repo "hamza-site".
+# Exact-time publishing: the Cloudflare Worker "admin-api" (cron, every minute) starts this workflow with
+# reason=scheduled-post in the minute a scheduled post is due. The */5 schedule below stays as the safety net.
+run-name: Sync (${{ github.event_name == 'workflow_dispatch' && (inputs.reason || 'manual') || github.event_name }})
 on:
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
+    inputs:
+      reason:
+        description: "Why this run was started (scheduled-post = a post became due, tick = Cloudflare 5-minute check)"
+        required: false
+        default: "manual"
+        type: string
   push:
     branches: [main]
     paths: [".github/workflows/sync.yml"]
@@ -27,6 +36,8 @@ jobs:
           path: site
 
       - name: ECG
+        # a run for a post that just became due only needs a fresh build: skip the slow extras
+        if: inputs.reason != 'scheduled-post'
         continue-on-error: true
         env:
           GH_USER: ${{ github.repository_owner }}
@@ -34,6 +45,7 @@ jobs:
         run: python3 site/scripts/ecg.py --out pub/assets/ecg.svg
 
       - name: Pillow (share images)
+        if: inputs.reason != 'scheduled-post'
         continue-on-error: true
         run: pip install --quiet --break-system-packages pillow
 
@@ -55,7 +67,9 @@ jobs:
         id: decide
         env:
           EVENT: ${{ github.event_name }}
+          REASON: ${{ inputs.reason }}
         run: |
+          echo "Run reason: ${REASON:-$EVENT}"
           # ecg*.svg time ke saath badalta hai, is liye key mein nahi; uski jagah har ghante ek rebuild
           assets=$(find pub/assets -type f ! -name 'ecg*' | sort | xargs sha256sum | sha256sum | cut -c1-16)
           # live = which posts are published right now: a post scheduled for 14:30 changes it at 14:30, so the site
@@ -64,7 +78,7 @@ jobs:
           key="$(git -C site rev-parse HEAD)-$assets-$live-$(date -u +%Y%m%d%H)"
           prev=$(cat pub/.build-key 2>/dev/null || true)
           echo "key=$key" >> "$GITHUB_OUTPUT"
-          if [ "$key" = "$prev" ] && [ "$EVENT" = "schedule" ]; then
+          if [ "$key" = "$prev" ] && { [ "$EVENT" = "schedule" ] || [ "$REASON" = "tick" ]; }; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "Kuch nahi badla, build + deploy skip"
           else
