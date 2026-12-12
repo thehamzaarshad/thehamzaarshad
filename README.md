@@ -158,13 +158,13 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=a3a5966b" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=931e151b" alt="GitHub contribution streak" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=9c3103b0" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=2754ce22" alt="GitHub contribution streak" width="420" />
 </picture></a>
 <br/>
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-langs-dark.svg?v=3ff80075" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-langs-light.svg?v=df1f15b2" alt="Most used programming languages" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-langs-dark.svg?v=10f720a0" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-langs-light.svg?v=d04884b6" alt="Most used programming languages" width="420" />
 </picture></a>
 
 </div>
@@ -184,8 +184,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=f27b9f0b" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=bf4361af" alt="GitHub contributions, last 31 days" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=dd535d83" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=373a3b90" alt="GitHub contributions, last 31 days" width="420" />
 </picture></a>
 
 </div>
