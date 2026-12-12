@@ -52,6 +52,24 @@ jobs:
       - name: SVGs + README
         run: python3 site/scripts/gen_assets.py --site site --out pub/assets --readme pub/README.md --json site/src/lib/generated.json
 
+      - name: Releases (GitHub -> releases page + download files)
+        # new releases and their APK / download files come from GitHub by themselves; your edits in the dashboard are kept
+        # (an entry already in releases.json is never overwritten). Public repos only.
+        if: inputs.reason != 'scheduled-post'
+        continue-on-error: true
+        working-directory: site
+        env:
+          GH_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          python3 scripts/gh_releases.py
+          git config user.name "sync-bot"
+          git config user.email "sync-bot@users.noreply.github.com"
+          git add src/lib/releases.json src/lib/release-extra.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "releases (auto)"
+          git pull --rebase --autostash -q && git push -q
+
       - name: Share images commit
         continue-on-error: true
         working-directory: site
