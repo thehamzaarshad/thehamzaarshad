@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 899" width="380" height="899" role="img" aria-label="How to read my vitals">
 <rect x="1" y="1" width="378" height="897" rx="18" fill="#16161A" stroke="#B1901F" stroke-opacity="0.4" stroke-width="2"/>
-<text x="22" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#ECE5D0" fill-opacity="0.78">Élő adat, frissítve 13 Dec, 01:21 PKT</text>
+<text x="22" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#ECE5D0" fill-opacity="0.78">Élő adat, frissítve 13 Dec, 01:27 PKT</text>
 <rect x="14" y="44" width="352" height="102" rx="12" fill="none" stroke="#B1901F" stroke-opacity="0.2" stroke-width="1.5"/>
 <text x="28" y="72" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#ECE5D0">HR (BPM)</text>
 <text x="352" y="74" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#B1901F">82</text>
@@ -14,12 +14,12 @@
 <text x="28" y="227" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#ECE5D0">terheléskor kissé csökkenhet.</tspan></text>
 <rect x="14" y="249" width="352" height="83" rx="12" fill="none" stroke="#B1901F" stroke-opacity="0.2" stroke-width="1.5"/>
 <text x="28" y="277" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#ECE5D0">NIBP (mmHg)</text>
-<text x="352" y="279" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#B1901F">127/77</text>
+<text x="352" y="279" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#B1901F">125/79</text>
 <text x="28" y="301" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#ECE5D0">Vérnyomás. Nyugalomban körülbelül 118/76;</tspan></text>
 <text x="28" y="320" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#ECE5D0">munka közben a szisztolés érték emelkedik.</tspan></text>
 <rect x="14" y="342" width="352" height="83" rx="12" fill="none" stroke="#B1901F" stroke-opacity="0.2" stroke-width="1.5"/>
 <text x="28" y="370" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#ECE5D0">RESP (rpm)</text>
-<text x="352" y="372" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#B1901F">18</text>
+<text x="352" y="372" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#B1901F">17</text>
 <text x="28" y="394" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#ECE5D0">Légzésszám. Nyugalomban körülbelül 14,</tspan></text>
 <text x="28" y="413" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#ECE5D0">munka közben akár 24.</tspan></text>
 <rect x="14" y="435" width="352" height="83" rx="12" fill="none" stroke="#B1901F" stroke-opacity="0.2" stroke-width="1.5"/>
