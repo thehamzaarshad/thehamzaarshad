@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 820" width="380" height="820" role="img" aria-label="How to read my vitals">
 <rect x="1" y="1" width="378" height="818" rx="18" fill="#042526" stroke="#DDDDDD" stroke-opacity="0.4" stroke-width="2"/>
-<text direction="rtl" x="358" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#E6F0EE" fill-opacity="0.78">براہِ راست ریڈنگ، اپ ڈیٹ 13 Dec, 01:17 PKT</text>
+<text direction="rtl" x="358" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#E6F0EE" fill-opacity="0.78">براہِ راست ریڈنگ، اپ ڈیٹ 13 Dec, 01:21 PKT</text>
 <rect x="14" y="44" width="352" height="102" rx="12" fill="none" stroke="#DDDDDD" stroke-opacity="0.2" stroke-width="1.5"/>
 <text direction="rtl" x="352" y="72" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E6F0EE">HR (BPM)</text>
 <text x="28" y="74" text-anchor="start" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#DDDDDD">82</text>
@@ -14,7 +14,7 @@
 <text direction="rtl" x="352" y="227" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">سرگرمی میں معمولی کمی ہوسکتی ہے۔</tspan></text>
 <rect x="14" y="249" width="352" height="83" rx="12" fill="none" stroke="#DDDDDD" stroke-opacity="0.2" stroke-width="1.5"/>
 <text direction="rtl" x="352" y="277" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E6F0EE">NIBP (mmHg)</text>
-<text x="28" y="279" text-anchor="start" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#DDDDDD">124/76</text>
+<text x="28" y="279" text-anchor="start" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#DDDDDD">127/77</text>
 <text direction="rtl" x="352" y="301" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">بلڈ پریشر. آرام میں تقریباً 118/76؛ کام کے</tspan></text>
 <text direction="rtl" x="352" y="320" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">دوران اوپری دباؤ بڑھتا ہے۔</tspan></text>
 <rect x="14" y="342" width="352" height="83" rx="12" fill="none" stroke="#DDDDDD" stroke-opacity="0.2" stroke-width="1.5"/>
@@ -24,7 +24,7 @@
 <text direction="rtl" x="352" y="413" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">کے دوران 24 تک۔</tspan></text>
 <rect x="14" y="435" width="352" height="83" rx="12" fill="none" stroke="#DDDDDD" stroke-opacity="0.2" stroke-width="1.5"/>
 <text direction="rtl" x="352" y="463" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E6F0EE">HRV (RMSSD ms)</text>
-<text x="28" y="465" text-anchor="start" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#DDDDDD">44</text>
+<text x="28" y="465" text-anchor="start" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#DDDDDD">47</text>
 <text direction="rtl" x="352" y="487" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">دل کی دھڑکن میں تغیر. آرام میں عموماً 35</tspan></text>
 <text direction="rtl" x="352" y="506" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E6F0EE">سے 60 ملی سیکنڈ، کام کے دوران کم ہوتا ہے۔</tspan></text>
 <rect x="14" y="528" width="352" height="102" rx="12" fill="none" stroke="#DDDDDD" stroke-opacity="0.2" stroke-width="1.5"/>
