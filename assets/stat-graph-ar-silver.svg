@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 236" width="420" height="236" role="img" aria-label="Contributions, last 31 days">
+<rect x="1" y="1" width="418" height="234" rx="20" fill="#DADADA" stroke="#BCBCBC" stroke-width="2"/>
+<rect x="22" y="22" width="4" height="16" rx="2" fill="#000000"/>
+<text x="34" y="35" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#000000" text-anchor="end" direction="rtl">مخطط المساهمات</text>
+<text x="398" y="35" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#555555" text-anchor="start" direction="rtl">آخر 31 يومًا  ·  المجموع 1202</text>
+<defs><linearGradient id="gsilver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000" stop-opacity=".38"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></linearGradient></defs>
+<line x1="44" y1="188.0" x2="396" y2="188.0" stroke="#BCBCBC" stroke-width="1" stroke-dasharray="0"/>
+<text x="36" y="192.0" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" text-anchor="end">0</text>
+<line x1="44" y1="129.0" x2="396" y2="129.0" stroke="#BCBCBC" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="36" y="133.0" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" text-anchor="end">97</text>
+<line x1="44" y1="70.0" x2="396" y2="70.0" stroke="#BCBCBC" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="36" y="74.0" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" text-anchor="end">194</text>
+<path d="M44.0,70.6 C47.9,85.4 51.8,98.5 55.7,115.0 C59.6,131.5 63.6,159.4 67.5,169.8 C71.4,180.1 75.3,180.1 79.2,180.1 C83.1,180.1 87.0,179.8 90.9,178.3 C94.8,176.7 98.8,171.0 102.7,171.0 C106.6,171.0 110.5,177.0 114.4,179.5 C118.3,182.0 122.2,186.2 126.1,186.2 C130.0,186.2 134.0,179.5 137.9,179.5 C141.8,179.5 145.7,185.6 149.6,185.6 C153.5,185.6 157.4,185.6 161.3,185.6 C165.2,185.6 169.2,186.0 173.1,186.2 C177.0,186.4 180.9,186.8 184.8,186.8 C188.7,186.8 192.6,174.4 196.5,167.3 C200.4,160.2 204.4,144.2 208.3,144.2 C212.2,144.2 216.1,173.4 220.0,173.4 C223.9,173.4 227.8,169.8 231.7,169.8 C235.6,169.8 239.6,176.4 243.5,177.1 C247.4,177.7 251.3,177.7 255.2,177.7 C259.1,177.7 263.0,177.7 266.9,174.0 C270.8,170.4 274.8,141.2 278.7,141.2 C282.6,141.2 286.5,144.9 290.4,149.7 C294.3,154.4 298.2,169.8 302.1,169.8 C306.0,169.8 310.0,147.2 313.9,147.2 C317.8,147.2 321.7,159.8 325.6,163.1 C329.5,166.3 333.4,166.7 337.3,166.7 C341.2,166.7 345.2,146.6 349.1,146.6 C353.0,146.6 356.9,146.6 360.8,147.9 C364.7,149.1 368.6,164.3 372.5,164.3 C376.4,164.3 380.4,161.2 384.3,161.2 C388.2,161.2 392.1,175.0 396.0,181.9 L396.0,188 L44.0,188 Z" fill="url(#gsilver)"/>
+<path d="M44.0,70.6 C47.9,85.4 51.8,98.5 55.7,115.0 C59.6,131.5 63.6,159.4 67.5,169.8 C71.4,180.1 75.3,180.1 79.2,180.1 C83.1,180.1 87.0,179.8 90.9,178.3 C94.8,176.7 98.8,171.0 102.7,171.0 C106.6,171.0 110.5,177.0 114.4,179.5 C118.3,182.0 122.2,186.2 126.1,186.2 C130.0,186.2 134.0,179.5 137.9,179.5 C141.8,179.5 145.7,185.6 149.6,185.6 C153.5,185.6 157.4,185.6 161.3,185.6 C165.2,185.6 169.2,186.0 173.1,186.2 C177.0,186.4 180.9,186.8 184.8,186.8 C188.7,186.8 192.6,174.4 196.5,167.3 C200.4,160.2 204.4,144.2 208.3,144.2 C212.2,144.2 216.1,173.4 220.0,173.4 C223.9,173.4 227.8,169.8 231.7,169.8 C235.6,169.8 239.6,176.4 243.5,177.1 C247.4,177.7 251.3,177.7 255.2,177.7 C259.1,177.7 263.0,177.7 266.9,174.0 C270.8,170.4 274.8,141.2 278.7,141.2 C282.6,141.2 286.5,144.9 290.4,149.7 C294.3,154.4 298.2,169.8 302.1,169.8 C306.0,169.8 310.0,147.2 313.9,147.2 C317.8,147.2 321.7,159.8 325.6,163.1 C329.5,166.3 333.4,166.7 337.3,166.7 C341.2,166.7 345.2,146.6 349.1,146.6 C353.0,146.6 356.9,146.6 360.8,147.9 C364.7,149.1 368.6,164.3 372.5,164.3 C376.4,164.3 380.4,161.2 384.3,161.2 C388.2,161.2 392.1,175.0 396.0,181.9" fill="none" stroke="#000000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44.0" cy="70.6" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="55.7" cy="115.0" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="67.5" cy="169.8" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="79.2" cy="180.1" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="90.9" cy="178.3" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="102.7" cy="171.0" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="114.4" cy="179.5" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="126.1" cy="186.2" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="137.9" cy="179.5" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="149.6" cy="185.6" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="161.3" cy="185.6" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="173.1" cy="186.2" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="184.8" cy="186.8" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="196.5" cy="167.3" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="208.3" cy="144.2" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="220.0" cy="173.4" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="231.7" cy="169.8" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="243.5" cy="177.1" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="255.2" cy="177.7" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="266.9" cy="174.0" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="278.7" cy="141.2" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="290.4" cy="149.7" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="302.1" cy="169.8" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="313.9" cy="147.2" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="325.6" cy="163.1" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="337.3" cy="166.7" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="349.1" cy="146.6" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="360.8" cy="147.9" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="372.5" cy="164.3" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="384.3" cy="161.2" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="396.0" cy="181.9" r="2.6" fill="#DADADA" stroke="#000000" stroke-width="1.6"/>
+<circle cx="44.0" cy="70.6" r="5.2" fill="#000000" stroke="#DADADA" stroke-width="2"/>
+<rect x="44.0" y="46.0" width="54" height="20" rx="10" fill="#000000"/>
+<text x="71.0" y="60" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" direction="rtl">الذروة 193</text>
+<text x="44.0" y="210" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#555555" text-anchor="end" direction="rtl">12 نوفمبر</text>
+<text x="220.0" y="210" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#555555" text-anchor="middle" direction="rtl">27 نوفمبر</text>
+<text x="396.0" y="210" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#555555" text-anchor="start" direction="rtl">12 ديسمبر</text>
+</svg>
