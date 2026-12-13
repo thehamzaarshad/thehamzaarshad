@@ -6,17 +6,17 @@
 <clipPath id="lb"><rect x="22" y="56" width="376" height="14" rx="7"/></clipPath>
 <rect x="22" y="56" width="376" height="14" rx="7" fill="#184444"/>
 <g clip-path="url(#lb)">
-<rect x="22.0" y="56" width="256.4" height="14" fill="#DDDDDD" fill-opacity="1.0"/>
-<rect x="279.9" y="56" width="46.2" height="14" fill="#DDDDDD" fill-opacity="0.8"/>
-<rect x="327.6" y="56" width="42.2" height="14" fill="#DDDDDD" fill-opacity="0.64"/>
+<rect x="22.0" y="56" width="256.7" height="14" fill="#DDDDDD" fill-opacity="1.0"/>
+<rect x="280.2" y="56" width="46.1" height="14" fill="#DDDDDD" fill-opacity="0.8"/>
+<rect x="327.7" y="56" width="42.1" height="14" fill="#DDDDDD" fill-opacity="0.64"/>
 <rect x="371.3" y="56" width="9.2" height="14" fill="#DDDDDD" fill-opacity="0.5"/>
 <rect x="382.0" y="56" width="6.9" height="14" fill="#DDDDDD" fill-opacity="0.38"/>
-<rect x="390.4" y="56" width="2.9" height="14" fill="#DDDDDD" fill-opacity="0.28"/>
+<rect x="390.4" y="56" width="2.8" height="14" fill="#DDDDDD" fill-opacity="0.28"/>
 <rect x="394.7" y="56" width="1.8" height="14" fill="#DDDDDD" fill-opacity="0.2"/>
 </g>
 <circle cx="27.0" cy="98" r="5" fill="#DDDDDD" fill-opacity="1.0"/>
 <text x="40.0" y="102" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E6F0EE" text-anchor="start">HTML</text>
-<text x="196.0" y="102" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#94B4B0" text-anchor="end">68.6%</text>
+<text x="196.0" y="102" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#94B4B0" text-anchor="end">68.7%</text>
 <circle cx="219.0" cy="98" r="5" fill="#DDDDDD" fill-opacity="0.8"/>
 <text x="232.0" y="102" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E6F0EE" text-anchor="start">JavaScript</text>
 <text x="388.0" y="102" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#94B4B0" text-anchor="end">12.7%</text>
@@ -25,7 +25,7 @@
 <text x="196.0" y="131" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#94B4B0" text-anchor="end">11.6%</text>
 <circle cx="219.0" cy="127" r="5" fill="#DDDDDD" fill-opacity="0.5"/>
 <text x="232.0" y="131" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E6F0EE" text-anchor="start">TypeScript</text>
-<text x="388.0" y="131" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#94B4B0" text-anchor="end">2.9%</text>
+<text x="388.0" y="131" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#94B4B0" text-anchor="end">2.8%</text>
 <circle cx="27.0" cy="156" r="5" fill="#DDDDDD" fill-opacity="0.38"/>
 <text x="40.0" y="160" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E6F0EE" text-anchor="start">CSS</text>
 <text x="196.0" y="160" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#94B4B0" text-anchor="end">2.2%</text>
