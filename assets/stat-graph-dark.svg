@@ -2,18 +2,18 @@
 <rect x="1" y="1" width="418" height="234" rx="20" fill="#2C1F2B" stroke="#4F3B3A" stroke-width="2"/>
 <rect x="22" y="22" width="4" height="16" rx="2" fill="#DCA54C"/>
 <text x="34" y="35" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#DCA54C" text-anchor="start" letter-spacing="1.6">CONTRIBUTION GRAPH</text>
-<text x="398" y="35" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#B8A57A" text-anchor="end">last 31 days  ·  1319 total</text>
+<text x="398" y="35" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#B8A57A" text-anchor="end">last 31 days  ·  1320 total</text>
 <defs><linearGradient id="gdark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCA54C" stop-opacity=".38"/><stop offset="1" stop-color="#DCA54C" stop-opacity="0"/></linearGradient></defs>
 <line x1="44" y1="188.0" x2="396" y2="188.0" stroke="#4F3B3A" stroke-width="1" stroke-dasharray="0"/>
 <text x="36" y="192.0" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#B8A57A" text-anchor="end">0</text>
 <line x1="44" y1="129.0" x2="396" y2="129.0" stroke="#4F3B3A" stroke-width="1" stroke-dasharray="3 4"/>
-<text x="36" y="133.0" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#B8A57A" text-anchor="end">142</text>
+<text x="36" y="133.0" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#B8A57A" text-anchor="end">143</text>
 <line x1="44" y1="70.0" x2="396" y2="70.0" stroke="#4F3B3A" stroke-width="1" stroke-dasharray="3 4"/>
-<text x="36" y="74.0" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#B8A57A" text-anchor="end">284</text>
-<path d="M44.0,138.1 C47.9,150.6 51.8,168.5 55.7,175.5 C59.6,182.6 63.6,182.6 67.5,182.6 C71.4,182.6 75.3,182.4 79.2,181.4 C83.1,180.3 87.0,176.4 90.9,176.4 C94.8,176.4 98.8,180.5 102.7,182.2 C106.6,183.9 110.5,186.8 114.4,186.8 C118.3,186.8 122.2,182.2 126.1,182.2 C130.0,182.2 134.0,186.3 137.9,186.3 C141.8,186.3 145.7,186.3 149.6,186.3 C153.5,186.3 157.4,186.6 161.3,186.8 C165.2,186.9 169.2,187.2 173.1,187.2 C177.0,187.2 180.9,178.7 184.8,173.9 C188.7,169.0 192.6,158.1 196.5,158.1 C200.4,158.1 204.4,178.0 208.3,178.0 C212.2,178.0 216.1,175.5 220.0,175.5 C223.9,175.5 227.8,180.1 231.7,180.5 C235.6,180.9 239.6,180.9 243.5,180.9 C247.4,180.9 251.3,180.9 255.2,178.4 C259.1,176.0 263.0,156.0 266.9,156.0 C270.8,156.0 274.8,158.6 278.7,161.8 C282.6,165.1 286.5,175.5 290.4,175.5 C294.3,175.5 298.2,160.2 302.1,160.2 C306.0,160.2 310.0,168.7 313.9,171.0 C317.8,173.2 321.7,173.5 325.6,173.5 C329.5,173.5 333.4,159.7 337.3,159.7 C341.2,159.7 345.2,159.7 349.1,160.6 C353.0,161.4 356.9,172.2 360.8,172.2 C364.7,172.2 368.6,170.5 372.5,170.5 C376.4,170.5 380.4,171.8 384.3,171.8 C388.2,171.8 392.1,103.9 396.0,70.0 L396.0,188 L44.0,188 Z" fill="url(#gdark)"/>
-<path d="M44.0,138.1 C47.9,150.6 51.8,168.5 55.7,175.5 C59.6,182.6 63.6,182.6 67.5,182.6 C71.4,182.6 75.3,182.4 79.2,181.4 C83.1,180.3 87.0,176.4 90.9,176.4 C94.8,176.4 98.8,180.5 102.7,182.2 C106.6,183.9 110.5,186.8 114.4,186.8 C118.3,186.8 122.2,182.2 126.1,182.2 C130.0,182.2 134.0,186.3 137.9,186.3 C141.8,186.3 145.7,186.3 149.6,186.3 C153.5,186.3 157.4,186.6 161.3,186.8 C165.2,186.9 169.2,187.2 173.1,187.2 C177.0,187.2 180.9,178.7 184.8,173.9 C188.7,169.0 192.6,158.1 196.5,158.1 C200.4,158.1 204.4,178.0 208.3,178.0 C212.2,178.0 216.1,175.5 220.0,175.5 C223.9,175.5 227.8,180.1 231.7,180.5 C235.6,180.9 239.6,180.9 243.5,180.9 C247.4,180.9 251.3,180.9 255.2,178.4 C259.1,176.0 263.0,156.0 266.9,156.0 C270.8,156.0 274.8,158.6 278.7,161.8 C282.6,165.1 286.5,175.5 290.4,175.5 C294.3,175.5 298.2,160.2 302.1,160.2 C306.0,160.2 310.0,168.7 313.9,171.0 C317.8,173.2 321.7,173.5 325.6,173.5 C329.5,173.5 333.4,159.7 337.3,159.7 C341.2,159.7 345.2,159.7 349.1,160.6 C353.0,161.4 356.9,172.2 360.8,172.2 C364.7,172.2 368.6,170.5 372.5,170.5 C376.4,170.5 380.4,171.8 384.3,171.8 C388.2,171.8 392.1,103.9 396.0,70.0" fill="none" stroke="#DCA54C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="44.0" cy="138.1" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="55.7" cy="175.5" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<text x="36" y="74.0" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#B8A57A" text-anchor="end">286</text>
+<path d="M44.0,138.5 C47.9,150.9 51.8,168.6 55.7,175.6 C59.6,182.6 63.6,182.6 67.5,182.6 C71.4,182.6 75.3,182.4 79.2,181.4 C83.1,180.4 87.0,176.4 90.9,176.4 C94.8,176.4 98.8,180.5 102.7,182.2 C106.6,183.9 110.5,186.8 114.4,186.8 C118.3,186.8 122.2,182.2 126.1,182.2 C130.0,182.2 134.0,186.3 137.9,186.3 C141.8,186.3 145.7,186.3 149.6,186.3 C153.5,186.3 157.4,186.6 161.3,186.8 C165.2,186.9 169.2,187.2 173.1,187.2 C177.0,187.2 180.9,178.8 184.8,174.0 C188.7,169.2 192.6,158.3 196.5,158.3 C200.4,158.3 204.4,178.1 208.3,178.1 C212.2,178.1 216.1,175.6 220.0,175.6 C223.9,175.6 227.8,180.2 231.7,180.6 C235.6,181.0 239.6,181.0 243.5,181.0 C247.4,181.0 251.3,181.0 255.2,178.5 C259.1,176.0 263.0,156.2 266.9,156.2 C270.8,156.2 274.8,158.8 278.7,162.0 C282.6,165.2 286.5,175.6 290.4,175.6 C294.3,175.6 298.2,160.4 302.1,160.4 C306.0,160.4 310.0,168.9 313.9,171.1 C317.8,173.3 321.7,173.6 325.6,173.6 C329.5,173.6 333.4,159.9 337.3,159.9 C341.2,159.9 345.2,159.9 349.1,160.8 C353.0,161.6 356.9,172.3 360.8,172.3 C364.7,172.3 368.6,170.7 372.5,170.7 C376.4,170.7 380.4,171.9 384.3,171.9 C388.2,171.9 392.1,104.2 396.0,70.4 L396.0,188 L44.0,188 Z" fill="url(#gdark)"/>
+<path d="M44.0,138.5 C47.9,150.9 51.8,168.6 55.7,175.6 C59.6,182.6 63.6,182.6 67.5,182.6 C71.4,182.6 75.3,182.4 79.2,181.4 C83.1,180.4 87.0,176.4 90.9,176.4 C94.8,176.4 98.8,180.5 102.7,182.2 C106.6,183.9 110.5,186.8 114.4,186.8 C118.3,186.8 122.2,182.2 126.1,182.2 C130.0,182.2 134.0,186.3 137.9,186.3 C141.8,186.3 145.7,186.3 149.6,186.3 C153.5,186.3 157.4,186.6 161.3,186.8 C165.2,186.9 169.2,187.2 173.1,187.2 C177.0,187.2 180.9,178.8 184.8,174.0 C188.7,169.2 192.6,158.3 196.5,158.3 C200.4,158.3 204.4,178.1 208.3,178.1 C212.2,178.1 216.1,175.6 220.0,175.6 C223.9,175.6 227.8,180.2 231.7,180.6 C235.6,181.0 239.6,181.0 243.5,181.0 C247.4,181.0 251.3,181.0 255.2,178.5 C259.1,176.0 263.0,156.2 266.9,156.2 C270.8,156.2 274.8,158.8 278.7,162.0 C282.6,165.2 286.5,175.6 290.4,175.6 C294.3,175.6 298.2,160.4 302.1,160.4 C306.0,160.4 310.0,168.9 313.9,171.1 C317.8,173.3 321.7,173.6 325.6,173.6 C329.5,173.6 333.4,159.9 337.3,159.9 C341.2,159.9 345.2,159.9 349.1,160.8 C353.0,161.6 356.9,172.3 360.8,172.3 C364.7,172.3 368.6,170.7 372.5,170.7 C376.4,170.7 380.4,171.9 384.3,171.9 C388.2,171.9 392.1,104.2 396.0,70.4" fill="none" stroke="#DCA54C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44.0" cy="138.5" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="55.7" cy="175.6" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
 <circle cx="67.5" cy="182.6" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
 <circle cx="79.2" cy="181.4" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
 <circle cx="90.9" cy="176.4" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
@@ -24,28 +24,28 @@
 <circle cx="149.6" cy="186.3" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
 <circle cx="161.3" cy="186.8" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
 <circle cx="173.1" cy="187.2" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="184.8" cy="173.9" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="196.5" cy="158.1" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="208.3" cy="178.0" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="220.0" cy="175.5" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="231.7" cy="180.5" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="243.5" cy="180.9" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="255.2" cy="178.4" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="266.9" cy="156.0" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="278.7" cy="161.8" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="290.4" cy="175.5" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="302.1" cy="160.2" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="313.9" cy="171.0" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="325.6" cy="173.5" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="337.3" cy="159.7" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="349.1" cy="160.6" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="360.8" cy="172.2" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="372.5" cy="170.5" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="384.3" cy="171.8" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="396.0" cy="70.0" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
-<circle cx="396.0" cy="70.0" r="5.2" fill="#DCA54C" stroke="#2C1F2B" stroke-width="2"/>
+<circle cx="184.8" cy="174.0" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="196.5" cy="158.3" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="208.3" cy="178.1" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="220.0" cy="175.6" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="231.7" cy="180.6" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="243.5" cy="181.0" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="255.2" cy="178.5" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="266.9" cy="156.2" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="278.7" cy="162.0" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="290.4" cy="175.6" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="302.1" cy="160.4" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="313.9" cy="171.1" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="325.6" cy="173.6" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="337.3" cy="159.9" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="349.1" cy="160.8" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="360.8" cy="172.3" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="372.5" cy="170.7" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="384.3" cy="171.9" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="396.0" cy="70.4" r="2.6" fill="#2C1F2B" stroke="#DCA54C" stroke-width="1.6"/>
+<circle cx="396.0" cy="70.4" r="5.2" fill="#DCA54C" stroke="#2C1F2B" stroke-width="2"/>
 <rect x="342.0" y="46.0" width="54" height="20" rx="10" fill="#DCA54C"/>
-<text x="369.0" y="60" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1A160C" text-anchor="middle">284 peak</text>
+<text x="369.0" y="60" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1A160C" text-anchor="middle">285 peak</text>
 <text x="44.0" y="210" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#B8A57A" text-anchor="start">Nov 13</text>
 <text x="220.0" y="210" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#B8A57A" text-anchor="middle">Nov 28</text>
 <text x="396.0" y="210" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#B8A57A" text-anchor="end">Dec 13</text>
