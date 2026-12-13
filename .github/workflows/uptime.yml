@@ -15,6 +15,7 @@ jobs:
           repository: thehamzaarshad/hamza-site
           token: ${{ secrets.DEPLOY_TOKEN }}
           path: site
+          persist-credentials: false # the token must not stay in site/.git/config while npm / python run
       - name: Check site and workers
         run: |
           SITE=$(grep -m1 '^site_url:' site/profile.txt | awk '{print $2}' | sed 's#/*$##')

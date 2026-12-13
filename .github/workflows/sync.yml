@@ -156,7 +156,7 @@ jobs:
             *) echo "$host" > build/CNAME; echo "CNAME: $host" ;;
           esac
 
-      - uses: peaceiris/actions-gh-pages@v4
+      - uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4
         if: steps.decide.outputs.skip != 'true'
         with:
           personal_token: ${{ secrets.DEPLOY_TOKEN }}

@@ -18,6 +18,7 @@ jobs:
           repository: thehamzaarshad/hamza-site
           token: ${{ secrets.DEPLOY_TOKEN }}
           path: site
+          persist-credentials: false # the token must not stay in site/.git/config while npm / python run
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -46,6 +47,7 @@ jobs:
           repository: thehamzaarshad/hamza-site
           token: ${{ secrets.DEPLOY_TOKEN }}
           path: site
+          persist-credentials: false # the token must not stay in site/.git/config while npm / python run
       - uses: actions/setup-node@v4
         with:
           node-version: 20
