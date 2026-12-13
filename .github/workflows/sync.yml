@@ -127,6 +127,8 @@ jobs:
       - name: Build website
         if: steps.decide.outputs.skip != 'true'
         working-directory: site
+        env:
+          VITE_ADMIN_API: ${{ vars.ADMIN_API_URL }} # empty = the default in the code
         run: |
           mkdir -p static/assets
           cp ../pub/assets/*.svg static/assets/
