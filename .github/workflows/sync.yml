@@ -1,6 +1,6 @@
 name: Sync
 # Every 5 min: ECG + all SVGs + README + website. The code lives in the private repo "hamza-site".
-# A push to the private repo "hamza-site" (dashboard, Termux) starts this with reason=push via its notify-sync.yml.
+# A push to the private repo "hamza-site" (dashboard, Termux) starts this with reason=push: the Cloudflare Worker "admin-api" (PushWatch, every minute) sees the new commit.
 # Exact-time publishing: the Cloudflare Worker "admin-api" (cron, every minute) starts this workflow with
 # reason=scheduled-post in the minute a scheduled post is due. The */5 schedule below stays as the safety net.
 run-name: Sync (${{ github.event_name == 'workflow_dispatch' && (inputs.reason || 'manual') || github.event_name }})
