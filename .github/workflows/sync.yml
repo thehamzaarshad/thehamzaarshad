@@ -1,5 +1,6 @@
 name: Sync
 # Every 5 min: ECG + all SVGs + README + website. The code lives in the private repo "hamza-site".
+# A push to the private repo "hamza-site" (dashboard, Termux) starts this with reason=push via its notify-sync.yml.
 # Exact-time publishing: the Cloudflare Worker "admin-api" (cron, every minute) starts this workflow with
 # reason=scheduled-post in the minute a scheduled post is due. The */5 schedule below stays as the safety net.
 run-name: Sync (${{ github.event_name == 'workflow_dispatch' && (inputs.reason || 'manual') || github.event_name }})
@@ -9,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       reason:
-        description: "Why this run was started (scheduled-post = a post became due, tick = Cloudflare 5-minute check)"
+        description: "Why this run was started (scheduled-post = a post became due, tick = Cloudflare 5-minute check, push = a commit in hamza-site)"
         required: false
         default: "manual"
         type: string
@@ -96,7 +97,7 @@ jobs:
           key="$(git -C site rev-parse HEAD)-$assets-$live-$(date -u +%Y%m%d%H)"
           prev=$(cat pub/.build-key 2>/dev/null || true)
           echo "key=$key" >> "$GITHUB_OUTPUT"
-          if [ "$key" = "$prev" ] && { [ "$EVENT" = "schedule" ] || [ "$REASON" = "tick" ]; }; then
+          if [ "$key" = "$prev" ] && { [ "$EVENT" = "schedule" ] || [ "$REASON" = "tick" ] || [ "$REASON" = "push" ]; }; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "Kuch nahi badla, build + deploy skip"
           else
