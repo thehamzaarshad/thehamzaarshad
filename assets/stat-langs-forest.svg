@@ -6,10 +6,10 @@
 <clipPath id="lb"><rect x="22" y="56" width="376" height="14" rx="7"/></clipPath>
 <rect x="22" y="56" width="376" height="14" rx="7" fill="#184444"/>
 <g clip-path="url(#lb)">
-<rect x="22.0" y="56" width="257.4" height="14" fill="#DDDDDD" fill-opacity="1.0"/>
-<rect x="280.9" y="56" width="45.8" height="14" fill="#DDDDDD" fill-opacity="0.8"/>
-<rect x="328.2" y="56" width="41.8" height="14" fill="#DDDDDD" fill-opacity="0.64"/>
-<rect x="371.5" y="56" width="9.1" height="14" fill="#DDDDDD" fill-opacity="0.5"/>
+<rect x="22.0" y="56" width="257.2" height="14" fill="#DDDDDD" fill-opacity="1.0"/>
+<rect x="280.7" y="56" width="45.8" height="14" fill="#DDDDDD" fill-opacity="0.8"/>
+<rect x="328.1" y="56" width="41.8" height="14" fill="#DDDDDD" fill-opacity="0.64"/>
+<rect x="371.4" y="56" width="9.1" height="14" fill="#DDDDDD" fill-opacity="0.5"/>
 <rect x="382.1" y="56" width="6.8" height="14" fill="#DDDDDD" fill-opacity="0.38"/>
 <rect x="390.4" y="56" width="2.8" height="14" fill="#DDDDDD" fill-opacity="0.28"/>
 <rect x="394.7" y="56" width="1.8" height="14" fill="#DDDDDD" fill-opacity="0.2"/>
