@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 936" width="380" height="936" role="img" aria-label="How to read my vitals">
 <rect x="1" y="1" width="378" height="934" rx="18" fill="#0C0C2E" stroke="#C2C2C2" stroke-opacity="0.4" stroke-width="2"/>
-<text x="22" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#E2E2F0" fill-opacity="0.78">Live reading, updated 14 Dec, 03:30 PKT</text>
+<text x="22" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#E2E2F0" fill-opacity="0.78">Live reading, updated 14 Dec, 03:33 PKT</text>
 <rect x="14" y="44" width="352" height="121" rx="12" fill="none" stroke="#C2C2C2" stroke-opacity="0.2" stroke-width="1.5"/>
 <text x="28" y="72" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E2E2F0">HR (BPM)</text>
-<text x="352" y="74" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#C2C2C2">88</text>
+<text x="352" y="74" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#C2C2C2">87</text>
 <text x="28" y="96" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">Live effort. Rests at ~70. Every recent</tspan></text>
 <text x="28" y="115" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">event (push, PR, review, issue) ramps HR</tspan></text>
 <text x="28" y="134" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">up toward ~130 within minutes, and it</tspan></text>
