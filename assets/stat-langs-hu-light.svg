@@ -6,13 +6,13 @@
 <clipPath id="lb"><rect x="22" y="56" width="376" height="14" rx="7"/></clipPath>
 <rect x="22" y="56" width="376" height="14" rx="7" fill="#E8DFC0"/>
 <g clip-path="url(#lb)">
-<rect x="22.0" y="56" width="257.2" height="14" fill="#816917" fill-opacity="1.0"/>
-<rect x="280.7" y="56" width="45.8" height="14" fill="#816917" fill-opacity="0.8"/>
-<rect x="328.1" y="56" width="41.8" height="14" fill="#816917" fill-opacity="0.64"/>
-<rect x="371.4" y="56" width="9.1" height="14" fill="#816917" fill-opacity="0.5"/>
+<rect x="22.0" y="56" width="257.3" height="14" fill="#816917" fill-opacity="1.0"/>
+<rect x="280.8" y="56" width="45.8" height="14" fill="#816917" fill-opacity="0.8"/>
+<rect x="328.1" y="56" width="41.9" height="14" fill="#816917" fill-opacity="0.64"/>
+<rect x="371.5" y="56" width="9.1" height="14" fill="#816917" fill-opacity="0.5"/>
 <rect x="382.1" y="56" width="6.8" height="14" fill="#816917" fill-opacity="0.38"/>
 <rect x="390.4" y="56" width="2.8" height="14" fill="#816917" fill-opacity="0.28"/>
-<rect x="394.7" y="56" width="1.8" height="14" fill="#816917" fill-opacity="0.2"/>
+<rect x="394.8" y="56" width="1.7" height="14" fill="#816917" fill-opacity="0.2"/>
 </g>
 <circle cx="27.0" cy="98" r="5" fill="#816917" fill-opacity="1.0"/>
 <text x="40.0" y="102" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#2B2410" text-anchor="start">HTML</text>
