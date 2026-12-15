@@ -158,8 +158,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=df9d11f9" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=760fb251" alt="GitHub contribution streak" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=f40f0595" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=671946a5" alt="GitHub contribution streak" width="420" />
 </picture></a>
 <br/>
 <a href="https://github.com/thehamzaarshad"><picture>
@@ -184,8 +184,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=1a4d0c94" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=c0ccb202" alt="GitHub contributions, last 31 days" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=b0ec3b5d" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=91fd84f3" alt="GitHub contributions, last 31 days" width="420" />
 </picture></a>
 
 </div>
