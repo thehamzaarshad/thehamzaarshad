@@ -6,17 +6,17 @@
 <clipPath id="lb"><rect x="22" y="56" width="376" height="14" rx="7"/></clipPath>
 <rect x="22" y="56" width="376" height="14" rx="7" fill="#BCBCBC"/>
 <g clip-path="url(#lb)">
-<rect x="22.0" y="56" width="236.1" height="14" fill="#000000" fill-opacity="1.0"/>
-<rect x="259.6" y="56" width="77.9" height="14" fill="#000000" fill-opacity="0.8"/>
-<rect x="339.1" y="56" width="35.1" height="14" fill="#000000" fill-opacity="0.64"/>
-<rect x="375.6" y="56" width="7.5" height="14" fill="#000000" fill-opacity="0.5"/>
+<rect x="22.0" y="56" width="236.4" height="14" fill="#000000" fill-opacity="1.0"/>
+<rect x="259.9" y="56" width="77.8" height="14" fill="#000000" fill-opacity="0.8"/>
+<rect x="339.2" y="56" width="35.0" height="14" fill="#000000" fill-opacity="0.64"/>
+<rect x="375.7" y="56" width="7.5" height="14" fill="#000000" fill-opacity="0.5"/>
 <rect x="384.6" y="56" width="5.5" height="14" fill="#000000" fill-opacity="0.38"/>
 <rect x="391.6" y="56" width="2.1" height="14" fill="#000000" fill-opacity="0.28"/>
 <rect x="395.3" y="56" width="1.2" height="14" fill="#000000" fill-opacity="0.2"/>
 </g>
 <circle cx="27.0" cy="98" r="5" fill="#000000" fill-opacity="1.0"/>
 <text x="40.0" y="102" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#141414" text-anchor="start">HTML</text>
-<text x="196.0" y="102" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#555555" text-anchor="end">63.2%</text>
+<text x="196.0" y="102" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#555555" text-anchor="end">63.3%</text>
 <circle cx="219.0" cy="98" r="5" fill="#000000" fill-opacity="0.8"/>
 <text x="232.0" y="102" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#141414" text-anchor="start">JavaScript</text>
 <text x="388.0" y="102" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#555555" text-anchor="end">21.1%</text>
