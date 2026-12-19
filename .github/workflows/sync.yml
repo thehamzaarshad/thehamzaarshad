@@ -35,6 +35,7 @@ jobs:
           repository: thehamzaarshad/hamza-site
           token: ${{ secrets.DEPLOY_TOKEN }}
           path: site
+          persist-credentials: false # the token must not stay in site/.git/config while npm / python run; push steps pass it per command (gx)
 
       - name: ECG
         # a run for a post that just became due only needs a fresh build: skip the slow extras
@@ -63,24 +64,30 @@ jobs:
           GH_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
         run: |
+          B64=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0); echo "::add-mask::$B64"
+          gx() { git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $B64" "$@"; }
           python3 scripts/gh_releases.py
           git config user.name "sync-bot"
           git config user.email "sync-bot@users.noreply.github.com"
           git add src/lib/releases.json src/lib/release-extra.json
           git diff --cached --quiet && exit 0
           git commit -q -m "releases (auto)"
-          git pull --rebase --autostash -q && git push -q
+          gx pull --rebase --autostash -q && gx push -q
 
       - name: Share images commit
         continue-on-error: true
         working-directory: site
+        env:
+          GH_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
         run: |
+          B64=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0); echo "::add-mask::$B64"
+          gx() { git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $B64" "$@"; }
           git config user.name "sync-bot"
           git config user.email "sync-bot@users.noreply.github.com"
           git add -A static scripts/og.stamp.json
           git diff --cached --quiet && exit 0
           git commit -q -m "share images (auto)"
-          git pull --rebase --autostash -q && git push -q
+          gx pull --rebase --autostash -q && gx push -q
 
       - name: Decide (skip if nothing changed)
         id: decide
@@ -116,9 +123,8 @@ jobs:
         working-directory: site
         run: npm ci --silent
 
-      - name: Lint + test (deploy nahi rokta)
+      - name: Lint + test (fail hone par deploy ruk jata hai)
         if: steps.decide.outputs.skip != 'true'
-        continue-on-error: true
         working-directory: site
         run: |
           npm run lint
