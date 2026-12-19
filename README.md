@@ -20,8 +20,8 @@
   <img src="https://thehamzaarshad.github.io/assets/stat-stars-light.svg?v=736ebb24" alt="GitHub stars" />
 </picture></a>
 <a href="https://github.com/thehamzaarshad?tab=followers"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-followers-dark.svg?v=48260866" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-followers-light.svg?v=a2764b9a" alt="GitHub followers" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-followers-dark.svg?v=61a6ff0b" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-followers-light.svg?v=329f24f9" alt="GitHub followers" />
 </picture></a>
 
 </div>
@@ -158,8 +158,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=f47826d9" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=807f0c42" alt="GitHub contribution streak" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=a99ea325" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=6bc21703" alt="GitHub contribution streak" width="420" />
 </picture></a>
 <br/>
 <a href="https://github.com/thehamzaarshad"><picture>
@@ -184,8 +184,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=a7181af4" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=ec7b703b" alt="GitHub contributions, last 31 days" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=99fe3e53" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=76393e47" alt="GitHub contributions, last 31 days" width="420" />
 </picture></a>
 
 </div>
