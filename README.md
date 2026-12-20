@@ -163,8 +163,8 @@
 </picture></a>
 <br/>
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-langs-dark.svg?v=2957900d" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-langs-light.svg?v=90b44ec8" alt="Most used programming languages" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-langs-dark.svg?v=64d4103b" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-langs-light.svg?v=f86ff679" alt="Most used programming languages" width="420" />
 </picture></a>
 
 </div>
