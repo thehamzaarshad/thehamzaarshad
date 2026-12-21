@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 48" width="334" height="48" role="img" aria-label="Contribution Pulse">
-<rect x="1" y="1" width="332" height="46" rx="23" fill="#D9D0BC" stroke="#CBC0A8" stroke-width="2"/>
-<rect x="22.5" y="20.5" width="7.0" height="7.0" fill="#553C0F" transform="rotate(45 26 24)"></rect><rect x="304.5" y="20.5" width="7.0" height="7.0" fill="#553C0F" transform="rotate(45 308 24)"></rect>
-<text x="167.0" y="31" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="22" fill="#553C0F">Contribution Pulse</text>
+<rect x="1" y="5" width="332" height="42" rx="12" fill="#C6B48F"/><rect x="1" y="1" width="332" height="42" rx="12" fill="#E5DAC2" stroke="#C6B48F" stroke-opacity="0.6"/><rect x="12" y="2" width="310" height="1" fill="#fff" fill-opacity="0.35"/>
+<rect x="22.5" y="20.5" width="7.0" height="7.0" fill="#6E4A0E" transform="rotate(45 26 24)"></rect><rect x="304.5" y="20.5" width="7.0" height="7.0" fill="#6E4A0E" transform="rotate(45 308 24)"></rect>
+<text x="167.0" y="31" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="22" fill="#6E4A0E">Contribution Pulse</text>
 </svg>

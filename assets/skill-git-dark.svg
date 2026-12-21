@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91 40" width="91" height="40" role="img" aria-label="Git">
-<rect x="1" y="1" width="89" height="38" rx="19" fill="#252030" stroke="#3A3447" stroke-width="2"/>
+<rect x="1" y="5" width="89" height="34" rx="12" fill="#3A3447"/><rect x="1" y="1" width="89" height="34" rx="12" fill="#252030" stroke="#3A3447" stroke-opacity="0.6"/><rect x="12" y="2" width="67" height="1" fill="#fff" fill-opacity="0.35"/>
 <g transform="translate(18 10)"><g stroke="#C99AFD" stroke-width="2" fill="none" stroke-linecap="round"><path d="M4 4v12M4 11c0-3 3-4 8-4"/></g><circle cx="4" cy="4" r="2.6" fill="#C99AFD"/><circle cx="4" cy="16" r="2.6" fill="#C99AFD"/><circle cx="16" cy="7" r="2.6" fill="#C99AFD"/></g>
 <text x="50" y="25.5" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="13" letter-spacing=".6" fill="#C99AFD">GIT</text>
 </svg>

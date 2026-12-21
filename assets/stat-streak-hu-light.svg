@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 222" width="420" height="222" role="img" aria-label="GitHub contribution streak">
-<rect x="1" y="1" width="418" height="220" rx="20" fill="#F8F2FF" stroke="#D5C4EA" stroke-width="2"/>
+<rect x="1" y="5" width="418" height="216" rx="30" fill="#D5C4EA"/><rect x="1" y="1" width="418" height="216" rx="30" fill="#F8F2FF" stroke="#D5C4EA" stroke-opacity="0.6"/><rect x="30" y="2" width="360" height="1" fill="#fff" fill-opacity="0.35"/>
 <rect x="22" y="22" width="4" height="16" rx="2" fill="#7E22CE"/>
 <text x="34" y="35" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#7E22CE" text-anchor="start" letter-spacing="1.6">HOZZÁJÁRULÁSI SOROZAT</text>
 <g transform="translate(0 18.0)">
 <rect x="139.5" y="62" width="1" height="86" fill="#D5C4EA"/>
 <rect x="279.5" y="62" width="1" height="86" fill="#D5C4EA"/>
-<text x="70.0" y="108" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#7E22CE" text-anchor="middle">4,040</text>
+<text x="70.0" y="108" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#7E22CE" text-anchor="middle">4,041</text>
 <text x="70.0" y="130" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#16101E" text-anchor="middle" letter-spacing="0.8">HOZZÁJÁRULÁS</text>
 <text x="70.0" y="147" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5F536E" text-anchor="middle">az elmúlt 12 hónap</text>
 <circle cx="210.0" cy="100" r="34" fill="none" stroke="#D5C4EA" stroke-width="5"/>

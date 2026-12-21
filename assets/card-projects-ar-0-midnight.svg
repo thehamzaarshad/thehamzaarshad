@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 115" width="380" height="115" role="img" aria-label="نبض المساهمة">
-<rect x="1" y="1" width="378" height="113" rx="18" fill="#0C0C2E" stroke="#2A2A54" stroke-width="2"/>
-<rect x="18" y="16" width="8" height="8" fill="#C2C2C2" transform="rotate(45 22 20)"/>
-<text direction="rtl" x="358" y="36" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#C2C2C2">نبض المساهمة</text>
-<text direction="rtl" x="358" y="59" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DEDEEB">شاشة مراقبة على نمط العناية المركزة تعرض نشاطي</text>
-<text direction="rtl" x="358" y="76" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DEDEEB">الفعلي على GitHub، وتتحدث كل خمس دقائق</text>
-<text direction="rtl" x="358" y="93" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DEDEEB">تقريبًا.</text>
+<rect x="1" y="5" width="378" height="109" rx="30" fill="#2E2E62"/><rect x="1" y="1" width="378" height="109" rx="30" fill="#1C1C46" stroke="#2E2E62" stroke-opacity="0.6"/><rect x="30" y="2" width="320" height="1" fill="#fff" fill-opacity="0.35"/>
+<rect x="18" y="16" width="8" height="8" fill="#A9BEFF" transform="rotate(45 22 20)"/>
+<text direction="rtl" x="358" y="36" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#A9BEFF">نبض المساهمة</text>
+<text direction="rtl" x="358" y="59" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#C6D4FF">شاشة مراقبة على نمط العناية المركزة تعرض نشاطي</text>
+<text direction="rtl" x="358" y="76" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#C6D4FF">الفعلي على GitHub، وتتحدث كل خمس دقائق</text>
+<text direction="rtl" x="358" y="93" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#C6D4FF">تقريبًا.</text>
 </svg>
