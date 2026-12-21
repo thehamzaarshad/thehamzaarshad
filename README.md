@@ -11,17 +11,17 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/avatar-dark.svg?v=4a409995" />
-  <img src="https://thehamzaarshad.github.io/assets/avatar-light.svg?v=4a409995" alt="Hamza Arshad" width="112" height="112" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/avatar-dark.svg?v=c6303be3" />
+  <img src="https://thehamzaarshad.github.io/assets/avatar-light.svg?v=c6303be3" alt="Hamza Arshad" width="112" height="112" />
 </picture>
 
 <a href="https://github.com/thehamzaarshad?tab=repositories"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-stars-dark.svg?v=f476e0c9" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-stars-light.svg?v=736ebb24" alt="GitHub stars" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-stars-dark.svg?v=f73e412c" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-stars-light.svg?v=70b30ef3" alt="GitHub stars" />
 </picture></a>
 <a href="https://github.com/thehamzaarshad?tab=followers"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-followers-dark.svg?v=76e9259d" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-followers-light.svg?v=6602e470" alt="GitHub followers" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-followers-dark.svg?v=2a99825c" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-followers-light.svg?v=edfe7bf1" alt="GitHub followers" />
 </picture></a>
 
 </div>
@@ -45,8 +45,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/about-dark.svg?v=02958473" />
-  <img src="https://thehamzaarshad.github.io/assets/about-light.svg?v=02958473" alt="About Me" width="400" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/about-dark.svg?v=62dc3cb5" />
+  <img src="https://thehamzaarshad.github.io/assets/about-light.svg?v=62dc3cb5" alt="About Me" width="400" />
 </picture>
 
 </div>
@@ -158,13 +158,13 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=15ca40db" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=903c5372" alt="GitHub contribution streak" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=bef00c00" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=8f8e9f4c" alt="GitHub contribution streak" width="420" />
 </picture></a>
 <br/>
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-langs-dark.svg?v=e594c043" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-langs-light.svg?v=672c2024" alt="Most used programming languages" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-langs-dark.svg?v=1e81aa7a" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-langs-light.svg?v=d960fe67" alt="Most used programming languages" width="420" />
 </picture></a>
 
 </div>
@@ -184,8 +184,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=843b6bea" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=ee5abc99" alt="GitHub contributions, last 31 days" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=37083253" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=c5bbaac8" alt="GitHub contributions, last 31 days" width="420" />
 </picture></a>
 
 </div>
