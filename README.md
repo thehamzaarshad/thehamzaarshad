@@ -184,8 +184,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=841ece0c" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=245acf9d" alt="GitHub contributions, last 31 days" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=9e199d71" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=c8853e0c" alt="GitHub contributions, last 31 days" width="420" />
 </picture></a>
 
 </div>
