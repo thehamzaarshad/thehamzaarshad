@@ -1,42 +1,42 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/banner-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/banner-light.svg" alt="Hamza Arshad" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/banner-luxury.svg?v=503f70a0" />
+  <img src="https://thehamzaarshad.github.io/assets/banner-golden.svg?v=a3af2667" alt="Hamza Arshad" width="100%" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/typing-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/typing-light.svg" alt="Assalam-o-Alaikum!" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/typing-luxury.svg?v=e75ebb0f" />
+  <img src="https://thehamzaarshad.github.io/assets/typing-golden.svg?v=1dcbb03f" alt="Assalam-o-Alaikum!" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/avatar-dark.svg?v=c6303be3" />
-  <img src="https://thehamzaarshad.github.io/assets/avatar-light.svg?v=c6303be3" alt="Hamza Arshad" width="112" height="112" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/avatar-luxury.svg?v=827e2ff1" />
+  <img src="https://thehamzaarshad.github.io/assets/avatar-golden.svg?v=4a409995" alt="Hamza Arshad" width="112" height="112" />
 </picture>
 
 <a href="https://github.com/thehamzaarshad?tab=repositories"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-stars-dark.svg?v=f73e412c" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-stars-light.svg?v=70b30ef3" alt="GitHub stars" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-stars-luxury.svg?v=ab04f6b4" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-stars-golden.svg?v=736ebb24" alt="GitHub stars" />
 </picture></a>
 <a href="https://github.com/thehamzaarshad?tab=followers"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-followers-dark.svg?v=2a99825c" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-followers-light.svg?v=edfe7bf1" alt="GitHub followers" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-followers-luxury.svg?v=dee673c2" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-followers-golden.svg?v=6602e470" alt="GitHub followers" />
 </picture></a>
 
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-luxury.svg?v=c0e4513b" />
+  <img src="https://thehamzaarshad.github.io/assets/divider-golden.svg?v=09caff36" alt="" width="100%" />
 </picture>
 
 <div align="center">
 
 <h3 align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-about-me-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/heading-about-me-light.svg" alt="About Me" height="48" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-about-me-luxury.svg?v=afa59df9" />
+  <img src="https://thehamzaarshad.github.io/assets/heading-about-me-golden.svg?v=999daef3" alt="About Me" height="48" />
 </picture>
 </h3>
 
@@ -45,8 +45,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/about-dark.svg?v=62dc3cb5" />
-  <img src="https://thehamzaarshad.github.io/assets/about-light.svg?v=62dc3cb5" alt="About Me" width="400" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/about-luxury.svg?v=31c71ed7" />
+  <img src="https://thehamzaarshad.github.io/assets/about-golden.svg?v=85d66bd1" alt="About Me" width="400" />
 </picture>
 
 </div>
@@ -54,42 +54,42 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/skill-python-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/skill-python-light.svg" alt="Python" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/skill-python-luxury.svg?v=7adf2ef8" />
+  <img src="https://thehamzaarshad.github.io/assets/skill-python-golden.svg?v=aa688ad3" alt="Python" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/skill-javascript-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/skill-javascript-light.svg" alt="JavaScript" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/skill-javascript-luxury.svg?v=a3042c4c" />
+  <img src="https://thehamzaarshad.github.io/assets/skill-javascript-golden.svg?v=a0d6d338" alt="JavaScript" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/skill-git-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/skill-git-light.svg" alt="Git" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/skill-git-luxury.svg?v=66c237a6" />
+  <img src="https://thehamzaarshad.github.io/assets/skill-git-golden.svg?v=021635c5" alt="Git" />
 </picture>
 
 <br/>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/social-github-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/social-github-light.svg" alt="Github" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/social-github-luxury.svg?v=91b5a0ff" />
+  <img src="https://thehamzaarshad.github.io/assets/social-github-golden.svg?v=0766a07c" alt="Github" />
 </picture></a>
 <a href="https://thehamzaarshad.github.io"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/social-website-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/social-website-light.svg" alt="Website" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/social-website-luxury.svg?v=0d1932c2" />
+  <img src="https://thehamzaarshad.github.io/assets/social-website-golden.svg?v=7719d314" alt="Website" />
 </picture></a>
 
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-luxury.svg?v=c0e4513b" />
+  <img src="https://thehamzaarshad.github.io/assets/divider-golden.svg?v=09caff36" alt="" width="100%" />
 </picture>
 
 <div align="center">
 
 <h3 align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-sec-projects-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/heading-sec-projects-light.svg" alt="Projects" height="48" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-sec-projects-luxury.svg?v=a5b00ced" />
+  <img src="https://thehamzaarshad.github.io/assets/heading-sec-projects-golden.svg?v=641be7d3" alt="Projects" height="48" />
 </picture>
 </h3>
 
@@ -98,38 +98,38 @@
 <div align="center">
 
 <a href="https://github.com/thehamzaarshad/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/card-projects-0-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/card-projects-0-light.svg" alt="Contribution Pulse" width="380" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/card-projects-0-luxury.svg?v=4b2a90e6" />
+  <img src="https://thehamzaarshad.github.io/assets/card-projects-0-golden.svg?v=440e13b6" alt="Contribution Pulse" width="380" />
 </picture></a>
 <a href="https://github.com/thehamzaarshad/volblock"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/card-projects-1-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/card-projects-1-light.svg" alt="VolBlock" width="380" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/card-projects-1-luxury.svg?v=fb746f6c" />
+  <img src="https://thehamzaarshad.github.io/assets/card-projects-1-golden.svg?v=e54ec662" alt="VolBlock" width="380" />
 </picture></a>
 
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-luxury.svg?v=c0e4513b" />
+  <img src="https://thehamzaarshad.github.io/assets/divider-golden.svg?v=09caff36" alt="" width="100%" />
 </picture>
 
 <div align="center">
 
 <h3 align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-contribution-pulse-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/heading-contribution-pulse-light.svg" alt="Contribution Pulse" height="48" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-contribution-pulse-luxury.svg?v=59667aa8" />
+  <img src="https://thehamzaarshad.github.io/assets/heading-contribution-pulse-golden.svg?v=51592686" alt="Contribution Pulse" height="48" />
 </picture>
 </h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/ecg-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/ecg-light.svg" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/ecg-luxury.svg?v=27f0721b" />
+  <img src="https://thehamzaarshad.github.io/assets/ecg-golden.svg?v=42316008" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/pulse-note-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/pulse-note-light.svg" alt="Pulse note" width="400" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/pulse-note-luxury.svg?v=c15a2b1e" />
+  <img src="https://thehamzaarshad.github.io/assets/pulse-note-golden.svg?v=9d9a3647" alt="Pulse note" width="400" />
 </picture>
 
 </div>
@@ -137,82 +137,82 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/vitals-guide-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/vitals-guide-light.svg" alt="How to read my vitals" width="380" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/vitals-guide-luxury.svg?v=af13556f" />
+  <img src="https://thehamzaarshad.github.io/assets/vitals-guide-golden.svg?v=ef35eb6e" alt="How to read my vitals" width="380" />
 </picture>
 
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-luxury.svg?v=c0e4513b" />
+  <img src="https://thehamzaarshad.github.io/assets/divider-golden.svg?v=09caff36" alt="" width="100%" />
 </picture>
 
 <div align="center">
 
 <h3 align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-github-engineering-stats-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/heading-github-engineering-stats-light.svg" alt="GitHub Engineering Stats" height="48" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-github-engineering-stats-luxury.svg?v=588bc2f1" />
+  <img src="https://thehamzaarshad.github.io/assets/heading-github-engineering-stats-golden.svg?v=d1c7d504" alt="GitHub Engineering Stats" height="48" />
 </picture>
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-dark.svg?v=ffcc4905" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-streak-light.svg?v=d3b8f17f" alt="GitHub contribution streak" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-streak-luxury.svg?v=d5e91bf3" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-streak-golden.svg?v=5fd08212" alt="GitHub contribution streak" width="420" />
 </picture></a>
 <br/>
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-langs-dark.svg?v=7e63a92f" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-langs-light.svg?v=9cf7e092" alt="Most used programming languages" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-langs-luxury.svg?v=f895094f" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-langs-golden.svg?v=f25f4804" alt="Most used programming languages" width="420" />
 </picture></a>
 
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-luxury.svg?v=c0e4513b" />
+  <img src="https://thehamzaarshad.github.io/assets/divider-golden.svg?v=09caff36" alt="" width="100%" />
 </picture>
 
 <div align="center">
 
 <h3 align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-contribution-analytics-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/heading-contribution-analytics-light.svg" alt="Contribution Analytics" height="48" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-contribution-analytics-luxury.svg?v=bd6ff848" />
+  <img src="https://thehamzaarshad.github.io/assets/heading-contribution-analytics-golden.svg?v=449609a0" alt="Contribution Analytics" height="48" />
 </picture>
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-dark.svg?v=d3cc2779" />
-  <img src="https://thehamzaarshad.github.io/assets/stat-graph-light.svg?v=9cdf8ec4" alt="GitHub contributions, last 31 days" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/stat-graph-luxury.svg?v=aece9ad6" />
+  <img src="https://thehamzaarshad.github.io/assets/stat-graph-golden.svg?v=ed52d212" alt="GitHub contributions, last 31 days" width="420" />
 </picture></a>
 
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/divider-light.svg" alt="" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/divider-luxury.svg?v=c0e4513b" />
+  <img src="https://thehamzaarshad.github.io/assets/divider-golden.svg?v=09caff36" alt="" width="100%" />
 </picture>
 
 <div align="center">
 
 <h3 align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-contribution-activity-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/heading-contribution-activity-light.svg" alt="Contribution Activity" height="48" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/heading-contribution-activity-luxury.svg?v=c17790ea" />
+  <img src="https://thehamzaarshad.github.io/assets/heading-contribution-activity-golden.svg?v=ff14d07d" alt="Contribution Activity" height="48" />
 </picture>
 </h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://thehamzaarshad.github.io/assets/snake-light.svg">
-  <img alt="Animated snake eating my GitHub contribution grid" src="https://thehamzaarshad.github.io/assets/snake-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/snake-luxury.svg?v=32adfc7f">
+  <source media="(prefers-color-scheme: light)" srcset="https://thehamzaarshad.github.io/assets/snake-golden.svg?v=8ec9869d">
+  <img alt="Animated snake eating my GitHub contribution grid" src="https://thehamzaarshad.github.io/assets/snake-golden.svg?v=8ec9869d" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/footer-dark.svg" />
-  <img src="https://thehamzaarshad.github.io/assets/footer-light.svg" alt="" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/footer-luxury.svg?v=607075b8" />
+  <img src="https://thehamzaarshad.github.io/assets/footer-golden.svg?v=d1c06595" alt="" width="100%" />
 </picture>
 
 </div>
