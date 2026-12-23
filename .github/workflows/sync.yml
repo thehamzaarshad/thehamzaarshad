@@ -39,7 +39,7 @@ jobs:
 
       - name: ECG
         # a run for a post that just became due only needs a fresh build: skip the slow extras
-        if: inputs.reason != 'scheduled-post'
+        if: inputs.reason != 'scheduled-post' && inputs.reason != 'push'
         continue-on-error: true
         env:
           GH_USER: ${{ github.repository_owner }}
@@ -47,7 +47,7 @@ jobs:
         run: python3 site/scripts/ecg.py --out pub/assets/ecg.svg
 
       - name: Pillow (share images)
-        if: inputs.reason != 'scheduled-post'
+        if: inputs.reason != 'scheduled-post' && inputs.reason != 'push'
         continue-on-error: true
         run: pip install --quiet --break-system-packages pillow
 
@@ -57,7 +57,7 @@ jobs:
       - name: Releases (GitHub -> releases page + download files)
         # new releases and their APK / download files come from GitHub by themselves; your edits in the dashboard are kept
         # (an entry already in content/data/releases.json is never overwritten). Public repos only.
-        if: inputs.reason != 'scheduled-post'
+        if: inputs.reason != 'scheduled-post' && inputs.reason != 'push'
         continue-on-error: true
         working-directory: site
         env:
