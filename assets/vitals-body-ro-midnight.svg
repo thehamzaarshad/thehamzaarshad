@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 955" width="380" height="955" role="img" aria-label="How to read my vitals">
 <rect x="1" y="5" width="378" height="949" rx="30" fill="#A9BEFF"/><rect x="1" y="1" width="378" height="949" rx="30" fill="#1C1C46" stroke="#A9BEFF" stroke-opacity="0.6"/><rect x="30" y="2" width="320" height="1" fill="#fff" fill-opacity="0.35"/>
-<text x="22" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#E2E2F0" fill-opacity="0.78">Valori live, actualizate 23 Dec, 05:16 PKT</text>
+<text x="22" y="28" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#E2E2F0" fill-opacity="0.78">Valori live, actualizate 23 Dec, 05:19 PKT</text>
 <rect x="14" y="44" width="352" height="121" rx="12" fill="none" stroke="#A9BEFF" stroke-opacity="0.2" stroke-width="1.5"/>
 <text x="28" y="72" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E2E2F0">HR (BPM)</text>
 <text x="352" y="74" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#A9BEFF">97</text>
@@ -22,7 +22,7 @@
 <text x="28" y="377" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">timpul lucrului.</tspan></text>
 <rect x="14" y="399" width="352" height="83" rx="12" fill="none" stroke="#A9BEFF" stroke-opacity="0.2" stroke-width="1.5"/>
 <text x="28" y="427" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14.5" fill="#E2E2F0">RESP (rpm)</text>
-<text x="352" y="429" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#A9BEFF">18</text>
+<text x="352" y="429" text-anchor="end" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#A9BEFF">20</text>
 <text x="28" y="451" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">Frecvența respiratorie. Aproximativ 14 în</tspan></text>
 <text x="28" y="470" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill-opacity="0.85"><tspan font-weight="400" font-style="normal" fill="#E2E2F0">repaus și până la 24 în timpul lucrului.</tspan></text>
 <rect x="14" y="492" width="352" height="102" rx="12" fill="none" stroke="#A9BEFF" stroke-opacity="0.2" stroke-width="1.5"/>
