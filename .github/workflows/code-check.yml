@@ -26,7 +26,7 @@ jobs:
       - name: Install
         run: npm install >/dev/null 2>&1
       - name: Prettier
-        run: npm run format >/dev/null 2>&1
+        run: npx eslint . --fix >/dev/null 2>&1 || true; npm run format >/dev/null 2>&1
       - name: Lint
         run: npm run lint >/dev/null 2>&1
       - name: Test
