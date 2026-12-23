@@ -172,6 +172,13 @@ jobs:
             *) echo "$host" > build/CNAME; echo "CNAME: $host" ;;
           esac
 
+      - name: Keep old build files (open tabs keep working after a deploy)
+        if: steps.decide.outputs.skip != 'true'
+        continue-on-error: true
+        run: |
+          git clone -q --depth 1 https://github.com/thehamzaarshad/thehamzaarshad.github.io.git /tmp/live
+          node site/scripts/keep-old-chunks.mjs /tmp/live site/build
+
       - uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4
         if: steps.decide.outputs.skip != 'true'
         with:
