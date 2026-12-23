@@ -56,7 +56,7 @@ jobs:
 
       - name: Releases (GitHub -> releases page + download files)
         # new releases and their APK / download files come from GitHub by themselves; your edits in the dashboard are kept
-        # (an entry already in releases.json is never overwritten). Public repos only.
+        # (an entry already in content/data/releases.json is never overwritten). Public repos only.
         if: inputs.reason != 'scheduled-post'
         continue-on-error: true
         working-directory: site
@@ -69,7 +69,7 @@ jobs:
           python3 scripts/gh_releases.py
           git config user.name "sync-bot"
           git config user.email "sync-bot@users.noreply.github.com"
-          git add src/lib/releases.json src/lib/release-extra.json
+          git add content/data/releases.json content/data/release-extra.json
           git diff --cached --quiet && exit 0
           git commit -q -m "releases (auto)"
           gx pull --rebase --autostash -q && gx push -q
