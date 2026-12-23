@@ -123,8 +123,8 @@
 </h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/ecg-luxury.svg?v=05c72871" />
-  <img src="https://thehamzaarshad.github.io/assets/ecg-golden.svg?v=a66b21d2" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/ecg-luxury.svg?v=52ce6603" />
+  <img src="https://thehamzaarshad.github.io/assets/ecg-golden.svg?v=4a3d5bf0" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
 </picture>
 
 <picture>
@@ -137,8 +137,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/vitals-guide-luxury.svg?v=556dee80" />
-  <img src="https://thehamzaarshad.github.io/assets/vitals-guide-golden.svg?v=d0e65817" alt="How to read my vitals" width="380" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/vitals-guide-luxury.svg?v=522bb2c5" />
+  <img src="https://thehamzaarshad.github.io/assets/vitals-guide-golden.svg?v=620e8488" alt="How to read my vitals" width="380" />
 </picture>
 
 </div>
@@ -205,9 +205,9 @@
 </h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/snake-luxury.svg?v=10fcb9f6">
-  <source media="(prefers-color-scheme: light)" srcset="https://thehamzaarshad.github.io/assets/snake-golden.svg?v=8db2902e">
-  <img alt="Animated snake eating my GitHub contribution grid" src="https://thehamzaarshad.github.io/assets/snake-golden.svg?v=8db2902e" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.github.io/assets/snake-luxury.svg?v=c183341a">
+  <source media="(prefers-color-scheme: light)" srcset="https://thehamzaarshad.github.io/assets/snake-golden.svg?v=3e49c0d4">
+  <img alt="Animated snake eating my GitHub contribution grid" src="https://thehamzaarshad.github.io/assets/snake-golden.svg?v=3e49c0d4" />
 </picture>
 
 <picture>
