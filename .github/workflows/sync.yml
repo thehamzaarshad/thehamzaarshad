@@ -112,7 +112,13 @@ jobs:
           key="$(git -C site rev-parse HEAD)-$assets-$live-$(date -u +%Y%m%d%H)"
           prev=$(cat pub/.build-key 2>/dev/null || true)
           echo "key=$key" >> "$GITHUB_OUTPUT"
-          if [ "$key" = "$prev" ] && { [ "$EVENT" = "schedule" ] || [ "$REASON" = "tick" ] || [ "$REASON" = "push" ]; }; then
+          # website host chosen in the dashboard (Settings > Site > Website host)
+          host=$(python3 -c "import json;print(json.load(open('site/src/lib/site.config.json')).get('hosting',{}).get('host','github'))")
+          echo "host=$host" >> "$GITHUB_OUTPUT"
+          if [ "$host" = vercel ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Website Vercel par hai: github.io par build + deploy nahi"
+          elif [ "$key" = "$prev" ] && { [ "$EVENT" = "schedule" ] || [ "$REASON" = "tick" ] || [ "$REASON" = "push" ]; }; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "Kuch nahi badla, build + deploy skip"
           else
@@ -201,6 +207,28 @@ jobs:
         with:
           path: pub/.build-key
           key: build-key-${{ github.run_id }}
+
+      - name: Redirect (only once, after the host became Vercel)
+        id: redirect
+        if: steps.decide.outputs.host == 'vercel'
+        env:
+          URL: https://thehamzaarshad.vercel.app
+        run: |
+          git clone -q --depth 1 https://github.com/thehamzaarshad/thehamzaarshad.github.io.git /tmp/old
+          if [ "$(cat /tmp/old/redirect.txt 2>/dev/null)" = "$URL" ]; then exit 0; fi
+          curl -sS -f -o /dev/null "$URL/" # the old site stays live if the new one does not answer
+          python3 site/scripts/redirect_site.py /tmp/old /tmp/redirect "$URL"
+          echo "publish=true" >> "$GITHUB_OUTPUT"
+
+      - uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4
+        if: steps.redirect.outputs.publish == 'true'
+        with:
+          personal_token: ${{ secrets.DEPLOY_TOKEN }}
+          external_repository: thehamzaarshad/thehamzaarshad.github.io
+          publish_branch: main
+          publish_dir: /tmp/redirect
+          force_orphan: true
+          commit_message: "redirect to vercel"
 
       - name: Commit README + assets
         if: always()
