@@ -2,6 +2,6 @@
 <rect x="1" y="5" width="378" height="109" rx="30" fill="#4F3B3A"/><rect x="1" y="1" width="378" height="109" rx="30" fill="#2C1F2B" stroke="#4F3B3A" stroke-opacity="0.6"/><rect x="30" y="2" width="320" height="1" fill="#fff" fill-opacity="0.35"/>
 <rect x="18" y="16" width="8" height="8" fill="#DCA54C" transform="rotate(45 22 20)"/>
 <text direction="rtl" x="358" y="36" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#DCA54C">VolBlock</text>
-<text direction="rtl" x="358" y="59" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#E8C55A">اینڈرائیڈ ایکسیسبلٹی سروس جو والیوم بٹن بلاک</text>
-<text direction="rtl" x="358" y="76" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#E8C55A">کرتی ہے۔</text>
+<text direction="rtl" x="358" y="59" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#E8C55A">Android Accessibility Service that blocks the</text>
+<text direction="rtl" x="358" y="76" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#E8C55A">volume keys</text>
 </svg>

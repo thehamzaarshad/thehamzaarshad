@@ -2,6 +2,6 @@
 <rect x="1" y="5" width="378" height="109" rx="30" fill="#B4B8C4"/><rect x="1" y="1" width="378" height="109" rx="30" fill="#EFF0F4" stroke="#B4B8C4" stroke-opacity="0.6"/><rect x="30" y="2" width="320" height="1" fill="#fff" fill-opacity="0.35"/>
 <rect x="18" y="16" width="8" height="8" fill="#000000" transform="rotate(45 22 20)"/>
 <text direction="rtl" x="358" y="36" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#000000">VolBlock</text>
-<text direction="rtl" x="358" y="59" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#282828">خدمة إمكانية وصول على Android تحظر أزرار</text>
-<text direction="rtl" x="358" y="76" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#282828">الصوت.</text>
+<text direction="rtl" x="358" y="59" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#282828">Android Accessibility Service that blocks the</text>
+<text direction="rtl" x="358" y="76" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#282828">volume keys</text>
 </svg>

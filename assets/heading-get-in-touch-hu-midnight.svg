@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 48" width="386" height="48" role="img" aria-label="Lépj kapcsolatba velem">
-<rect x="1" y="5" width="384" height="42" rx="12" fill="#2E2E62"/><rect x="1" y="1" width="384" height="42" rx="12" fill="#0C0C28" stroke="#2E2E62" stroke-opacity="0.6"/><rect x="12" y="2" width="362" height="1" fill="#fff" fill-opacity="0.35"/>
-<rect x="22.5" y="20.5" width="7.0" height="7.0" fill="#A9BEFF" transform="rotate(45 26 24)"></rect><rect x="356.5" y="20.5" width="7.0" height="7.0" fill="#A9BEFF" transform="rotate(45 360 24)"></rect>
-<text x="193.0" y="31" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="22" fill="#A9BEFF">Lépj kapcsolatba velem</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 48" width="256" height="48" role="img" aria-label="Get in touch">
+<rect x="1" y="5" width="254" height="42" rx="12" fill="#2E2E62"/><rect x="1" y="1" width="254" height="42" rx="12" fill="#0C0C28" stroke="#2E2E62" stroke-opacity="0.6"/><rect x="12" y="2" width="232" height="1" fill="#fff" fill-opacity="0.35"/>
+<rect x="22.5" y="20.5" width="7.0" height="7.0" fill="#A9BEFF" transform="rotate(45 26 24)"></rect><rect x="226.5" y="20.5" width="7.0" height="7.0" fill="#A9BEFF" transform="rotate(45 230 24)"></rect>
+<text x="128.0" y="31" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="22" fill="#A9BEFF">Get in touch</text>
 </svg>

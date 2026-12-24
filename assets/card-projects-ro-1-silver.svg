@@ -2,6 +2,6 @@
 <rect x="1" y="5" width="378" height="109" rx="30" fill="#B4B8C4"/><rect x="1" y="1" width="378" height="109" rx="30" fill="#EFF0F4" stroke="#B4B8C4" stroke-opacity="0.6"/><rect x="30" y="2" width="320" height="1" fill="#fff" fill-opacity="0.35"/>
 <rect x="354" y="16" width="8" height="8" fill="#000000" transform="rotate(45 358 20)"/>
 <text x="22" y="36" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#000000">VolBlock</text>
-<text x="22" y="59" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#282828">Serviciu Android de accesibilitate care</text>
-<text x="22" y="76" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#282828">blochează tastele de volum.</text>
+<text x="22" y="59" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#282828">Android Accessibility Service that blocks the</text>
+<text x="22" y="76" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#282828">volume keys</text>
 </svg>

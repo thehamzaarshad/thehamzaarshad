@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 321 48" width="321" height="48" role="img" aria-label="کنٹریبیوشن سرگرمی">
-<rect x="1" y="5" width="319" height="42" rx="12" fill="#E8DFC0"/><rect x="1" y="1" width="319" height="42" rx="12" fill="#F3EEDD" stroke="#E8DFC0" stroke-opacity="0.6"/><rect x="12" y="2" width="297" height="1" fill="#fff" fill-opacity="0.35"/>
-<rect x="22.5" y="20.5" width="7.0" height="7.0" fill="#816917" transform="rotate(45 26 24)"></rect><rect x="291.5" y="20.5" width="7.0" height="7.0" fill="#816917" transform="rotate(45 295 24)"></rect>
-<text x="160.5" y="31" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="22" fill="#816917">کنٹریبیوشن سرگرمی</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 373 48" width="373" height="48" role="img" aria-label="Contribution Activity">
+<rect x="1" y="5" width="371" height="42" rx="12" fill="#E8DFC0"/><rect x="1" y="1" width="371" height="42" rx="12" fill="#F3EEDD" stroke="#E8DFC0" stroke-opacity="0.6"/><rect x="12" y="2" width="349" height="1" fill="#fff" fill-opacity="0.35"/>
+<rect x="22.5" y="20.5" width="7.0" height="7.0" fill="#816917" transform="rotate(45 26 24)"></rect><rect x="343.5" y="20.5" width="7.0" height="7.0" fill="#816917" transform="rotate(45 347 24)"></rect>
+<text x="186.5" y="31" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="22" fill="#816917">Contribution Activity</text>
 </svg>
