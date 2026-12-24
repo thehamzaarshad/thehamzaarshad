@@ -20,8 +20,8 @@
   <img src="https://thehamzaarshad.vercel.app/assets/stat-stars-golden.svg?v=736ebb24" alt="GitHub stars" />
 </picture></a>
 <a href="https://github.com/thehamzaarshad?tab=followers"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/stat-followers-luxury.svg?v=ec48a3fe" />
-  <img src="https://thehamzaarshad.vercel.app/assets/stat-followers-golden.svg?v=329f24f9" alt="GitHub followers" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/stat-followers-luxury.svg?v=5356659d" />
+  <img src="https://thehamzaarshad.vercel.app/assets/stat-followers-golden.svg?v=a2764b9a" alt="GitHub followers" />
 </picture></a>
 
 </div>
@@ -123,8 +123,8 @@
 </h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/ecg-luxury.svg?v=f0f9825c" />
-  <img src="https://thehamzaarshad.vercel.app/assets/ecg-golden.svg?v=c1b93ba7" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/ecg-luxury.svg?v=c89edd3a" />
+  <img src="https://thehamzaarshad.vercel.app/assets/ecg-golden.svg?v=ff32e1a4" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
 </picture>
 
 <picture>
@@ -137,8 +137,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/vitals-guide-luxury.svg?v=52898c8b" />
-  <img src="https://thehamzaarshad.vercel.app/assets/vitals-guide-golden.svg?v=adec1d1e" alt="How to read my vitals" width="380" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/vitals-guide-luxury.svg?v=0a67233d" />
+  <img src="https://thehamzaarshad.vercel.app/assets/vitals-guide-golden.svg?v=49ccd617" alt="How to read my vitals" width="380" />
 </picture>
 
 </div>
