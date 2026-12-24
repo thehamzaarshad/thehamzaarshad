@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 115" width="380" height="115" role="img" aria-label="Contribution Pulse">
-<rect x="1" y="5" width="378" height="109" rx="30" fill="#C6B48F"/><rect x="1" y="1" width="378" height="109" rx="30" fill="#F8F3E7" stroke="#C6B48F" stroke-opacity="0.6"/><rect x="30" y="2" width="320" height="1" fill="#fff" fill-opacity="0.35"/>
-<rect x="18" y="16" width="8" height="8" fill="#6E4A0E" transform="rotate(45 22 20)"/>
-<text direction="rtl" x="358" y="36" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#6E4A0E">Contribution Pulse</text>
-<text direction="rtl" x="358" y="59" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#553809">ICU-style bedside monitor driven by my real</text>
-<text direction="rtl" x="358" y="76" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#553809">GitHub activity, updated every ~5 minutes via</text>
-<text direction="rtl" x="358" y="93" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#553809">GitHub Actions</text>
-</svg>
