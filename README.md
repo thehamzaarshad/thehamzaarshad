@@ -123,8 +123,8 @@
 </h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/ecg-luxury.svg?v=7e0d71cd" />
-  <img src="https://thehamzaarshad.vercel.app/assets/ecg-golden.svg?v=2c051a9d" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/ecg-luxury.svg?v=b7c3cb2a" />
+  <img src="https://thehamzaarshad.vercel.app/assets/ecg-golden.svg?v=31170a82" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
 </picture>
 
 <picture>
@@ -137,8 +137,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/vitals-guide-luxury.svg?v=d7944277" />
-  <img src="https://thehamzaarshad.vercel.app/assets/vitals-guide-golden.svg?v=95d778be" alt="How to read my vitals" width="380" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/vitals-guide-luxury.svg?v=779d653a" />
+  <img src="https://thehamzaarshad.vercel.app/assets/vitals-guide-golden.svg?v=78a37ab1" alt="How to read my vitals" width="380" />
 </picture>
 
 </div>
@@ -158,8 +158,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/stat-streak-luxury.svg?v=a45725e4" />
-  <img src="https://thehamzaarshad.vercel.app/assets/stat-streak-golden.svg?v=254972e5" alt="GitHub contribution streak" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/stat-streak-luxury.svg?v=f05e65cd" />
+  <img src="https://thehamzaarshad.vercel.app/assets/stat-streak-golden.svg?v=68aaa215" alt="GitHub contribution streak" width="420" />
 </picture></a>
 <br/>
 <a href="https://github.com/thehamzaarshad"><picture>
@@ -184,8 +184,8 @@
 </h3>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/stat-graph-luxury.svg?v=738dd4a0" />
-  <img src="https://thehamzaarshad.vercel.app/assets/stat-graph-golden.svg?v=f8e12b42" alt="GitHub contributions, last 31 days" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/stat-graph-luxury.svg?v=f0347298" />
+  <img src="https://thehamzaarshad.vercel.app/assets/stat-graph-golden.svg?v=bf11dd57" alt="GitHub contributions, last 31 days" width="420" />
 </picture></a>
 
 </div>
