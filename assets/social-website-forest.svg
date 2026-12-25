@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 272 40" width="272" height="40" role="img" aria-label="thehamzaarshad.github.io">
-<rect x="1" y="5" width="270" height="34" rx="12" fill="#4a9d7c"/><rect x="1" y="1" width="270" height="34" rx="12" fill="#6EE7B7" stroke="#4a9d7c" stroke-opacity="0.6"/><rect x="12" y="2" width="248" height="1" fill="#fff" fill-opacity="0.35"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 40" width="280" height="40" role="img" aria-label="thehamzaarshad.vercel.app">
+<rect x="1" y="5" width="278" height="34" rx="12" fill="#4a9d7c"/><rect x="1" y="1" width="278" height="34" rx="12" fill="#6EE7B7" stroke="#4a9d7c" stroke-opacity="0.6"/><rect x="12" y="2" width="256" height="1" fill="#fff" fill-opacity="0.35"/>
 <g transform="translate(18 10)"><circle cx="10" cy="10" r="9" stroke="#001617" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><ellipse cx="10" cy="10" rx="4" ry="9" stroke="#001617" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M1 10h18" stroke="#001617" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
-<text x="50" y="25.5" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="13" letter-spacing=".4" fill="#001617">thehamzaarshad.github.io</text>
+<text x="50" y="25.5" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="13" letter-spacing=".4" fill="#001617">thehamzaarshad.vercel.app</text>
 </svg>
