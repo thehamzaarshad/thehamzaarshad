@@ -69,12 +69,12 @@
 <br/>
 
 <a href="https://github.com/thehamzaarshad"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/social-github-luxury.svg?v=91b5a0ff" />
-  <img src="https://thehamzaarshad.vercel.app/assets/social-github-golden.svg?v=0766a07c" alt="Github" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/social-github-luxury.svg?v=599eb88a" />
+  <img src="https://thehamzaarshad.vercel.app/assets/social-github-golden.svg?v=eaa69ad8" alt="Github" />
 </picture></a>
 <a href="https://thehamzaarshad.vercel.app"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/social-website-luxury.svg?v=cd0b3f32" />
-  <img src="https://thehamzaarshad.vercel.app/assets/social-website-golden.svg?v=bb399913" alt="Website" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/social-website-luxury.svg?v=fe37d297" />
+  <img src="https://thehamzaarshad.vercel.app/assets/social-website-golden.svg?v=0f83e6fe" alt="Website" />
 </picture></a>
 
 </div>
