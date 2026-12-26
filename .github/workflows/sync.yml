@@ -95,7 +95,7 @@ jobs:
 
       - name: Restore build key
         # the key of the last deploy lives in the Actions cache, not in git (no more "sync: assets + README" commits for it)
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: pub/.build-key
           key: build-key-${{ github.run_id }}
@@ -207,7 +207,7 @@ jobs:
 
       - name: Save build key
         if: steps.decide.outputs.skip != 'true'
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: pub/.build-key
           key: build-key-${{ github.run_id }}
