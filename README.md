@@ -123,8 +123,8 @@
 </h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/ecg-luxury.svg?v=4b1da819" />
-  <img src="https://thehamzaarshad.vercel.app/assets/ecg-golden.svg?v=c9d81002" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/ecg-luxury.svg?v=299f72f5" />
+  <img src="https://thehamzaarshad.vercel.app/assets/ecg-golden.svg?v=ac2dd6d1" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
 </picture>
 
 <picture>
@@ -137,8 +137,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/vitals-guide-luxury.svg?v=a65a26b8" />
-  <img src="https://thehamzaarshad.vercel.app/assets/vitals-guide-golden.svg?v=ca97299a" alt="How to read my vitals" width="380" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/vitals-guide-luxury.svg?v=0c1d387d" />
+  <img src="https://thehamzaarshad.vercel.app/assets/vitals-guide-golden.svg?v=38ac2011" alt="How to read my vitals" width="380" />
 </picture>
 
 </div>
