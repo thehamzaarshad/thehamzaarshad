@@ -123,8 +123,8 @@
 </h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/ecg-luxury.svg?v=7c3df936" />
-  <img src="https://thehamzaarshad.vercel.app/assets/ecg-golden.svg?v=297b04b1" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/ecg-luxury.svg?v=77020de9" />
+  <img src="https://thehamzaarshad.vercel.app/assets/ecg-golden.svg?v=14d270d6" alt="Contribution Pulse - live ICU-style monitor of my GitHub activity" width="100%" />
 </picture>
 
 <picture>
@@ -137,8 +137,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/vitals-guide-luxury.svg?v=dea476a0" />
-  <img src="https://thehamzaarshad.vercel.app/assets/vitals-guide-golden.svg?v=569ad740" alt="How to read my vitals" width="380" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/vitals-guide-luxury.svg?v=6ce1b78c" />
+  <img src="https://thehamzaarshad.vercel.app/assets/vitals-guide-golden.svg?v=fcd8802f" alt="How to read my vitals" width="380" />
 </picture>
 
 </div>
@@ -205,9 +205,9 @@
 </h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/snake-luxury.svg?v=31cd38bf">
-  <source media="(prefers-color-scheme: light)" srcset="https://thehamzaarshad.vercel.app/assets/snake-golden.svg?v=0a1d1992">
-  <img alt="Animated snake eating my GitHub contribution grid" src="https://thehamzaarshad.vercel.app/assets/snake-golden.svg?v=0a1d1992" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://thehamzaarshad.vercel.app/assets/snake-luxury.svg?v=55bb0ab9">
+  <source media="(prefers-color-scheme: light)" srcset="https://thehamzaarshad.vercel.app/assets/snake-golden.svg?v=14952734">
+  <img alt="Animated snake eating my GitHub contribution grid" src="https://thehamzaarshad.vercel.app/assets/snake-golden.svg?v=14952734" />
 </picture>
 
 <picture>
