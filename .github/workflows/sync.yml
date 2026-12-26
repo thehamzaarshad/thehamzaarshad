@@ -39,12 +39,16 @@ jobs:
 
       - name: ECG
         # a run for a post that just became due only needs a fresh build: skip the slow extras
-        if: inputs.reason != 'scheduled-post' && inputs.reason != 'push'
         continue-on-error: true
         env:
+          REASON: ${{ inputs.reason }}
           GH_USER: ${{ github.repository_owner }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 site/scripts/ecg.py --out pub/assets/ecg.svg
+        run: |
+          if ls pub/assets/ecg-*.svg >/dev/null 2>&1; then
+            case "$REASON" in scheduled-post|push) exit 0 ;; esac
+          fi
+          python3 site/scripts/ecg.py --out pub/assets/ecg.svg
 
       - name: Pillow (share images)
         if: inputs.reason != 'scheduled-post' && inputs.reason != 'push'
@@ -233,7 +237,13 @@ jobs:
       - name: Commit README + assets
         if: always()
         working-directory: pub
+        env:
+          HOST: ${{ steps.decide.outputs.host }}
         run: |
+          # svg-cleanup
+          if [ "$HOST" = vercel ] && ! grep -qE '(src|srcset)="(\./)?assets/' README.md; then
+            rm -f assets/*.svg
+          fi
           git config user.name "sync-bot"
           git config user.email "sync-bot@users.noreply.github.com"
           git add -A README.md assets
