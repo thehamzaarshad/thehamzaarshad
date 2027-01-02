@@ -1,0 +1,122 @@
+name: Sync
+# Every 5 min: ECG + all SVGs + README + website. The code lives in the private repo "hamza-site".
+# A push to the private repo "hamza-site" (dashboard, Termux) starts this with reason=push: the Cloudflare Worker "admin-api" (PushWatch, every minute) sees the new commit.
+# Exact-time publishing: the Cloudflare Worker "admin-api" (cron, every minute) starts this workflow with
+# reason=scheduled-post in the minute a scheduled post is due. The */5 schedule below stays as the safety net.
+run-name: Sync (${{ github.event_name == 'workflow_dispatch' && (inputs.reason || 'manual') || github.event_name }})
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: "Why this run was started (scheduled-post = a post became due, tick = Cloudflare 5-minute check, push = a commit in hamza-site)"
+        required: false
+        default: "manual"
+        type: string
+  push:
+    branches: [main]
+    paths: [".github/workflows/sync.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: pub-assets
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: pub
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: thehamzaarshad/hamza-site
+          token: ${{ secrets.DEPLOY_TOKEN }}
+          path: site
+          persist-credentials: false # the token must not stay in site/.git/config while npm / python run; push steps pass it per command (gx)
+
+      - name: ECG
+        # a run for a post that just became due only needs a fresh build: skip the slow extras
+        continue-on-error: true
+        env:
+          REASON: ${{ inputs.reason }}
+          GH_USER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ls pub/assets/ecg-*.svg >/dev/null 2>&1; then
+            case "$REASON" in scheduled-post|push) exit 0 ;; esac
+          fi
+          python3 site/scripts/ecg.py --out pub/assets/ecg.svg
+
+      - name: Pillow (share images)
+        if: inputs.reason != 'scheduled-post' && inputs.reason != 'push'
+        continue-on-error: true
+        run: pip install --quiet --break-system-packages pillow
+
+      - name: SVGs + README
+        run: python3 site/scripts/gen_assets.py --site site --out pub/assets --readme pub/README.md --json site/src/lib/generated.json
+
+      - name: Releases (GitHub -> releases page + download files)
+        # new releases and their APK / download files come from GitHub by themselves; your edits in the dashboard are kept
+        # (an entry already in content/data/releases.json is never overwritten). Public repos only.
+        if: inputs.reason != 'scheduled-post' && inputs.reason != 'push'
+        continue-on-error: true
+        working-directory: site
+        env:
+          GH_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          B64=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0); echo "::add-mask::$B64"
+          gx() { git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $B64" "$@"; }
+          python3 scripts/gh_releases.py
+          git config user.name "sync-bot"
+          git config user.email "sync-bot@users.noreply.github.com"
+          git add content/data/releases.json content/data/release-extra.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "releases (auto)"
+          gx pull --rebase --autostash -q && gx push -q
+
+      - name: Share images commit
+        continue-on-error: true
+        working-directory: site
+        env:
+          GH_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+        run: |
+          B64=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0); echo "::add-mask::$B64"
+          gx() { git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $B64" "$@"; }
+          git config user.name "sync-bot"
+          git config user.email "sync-bot@users.noreply.github.com"
+          git add -A static scripts/og.stamp.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "share images (auto)"
+          gx pull --rebase --autostash -q && gx push -q
+
+      - name: Commit README + assets
+        if: always()
+        working-directory: pub
+        run: |
+          # svg-cleanup
+          if ! grep -qE '(src|srcset)="(\./)?assets/' README.md; then
+            rm -f assets/*.svg
+          fi
+          git config user.name "sync-bot"
+          git config user.email "sync-bot@users.noreply.github.com"
+          git add -A README.md assets
+          git diff --cached --quiet && exit 0
+          # history nahi rakhni: har baar sirf aik commit (latest files)
+          keep=$(mktemp -d)
+          cp -r README.md assets "$keep"/
+          for i in 1 2 3; do
+            git fetch -q --depth 1 origin main
+            base=$(git rev-parse FETCH_HEAD)
+            git reset -q --hard "$base"
+            rm -rf README.md assets
+            cp -r "$keep"/. .
+            git add -A README.md assets
+            c=$(git commit-tree "$(git write-tree)" -m "sync: latest")
+            git push -q --force-with-lease=main:"$base" origin "$c":refs/heads/main && exit 0
+            sleep 5
+          done
+          exit 1
